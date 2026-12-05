@@ -527,7 +527,8 @@ async function hashPin(code, pin){
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('ic26:' + code + ':' + pin));
   return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2,'0')).join('');
 }
-const inviteUrl = token => (PAGE_URL || 'https://claude.ai/…') + '#i-' + token;
+const nameTag = n => encodeURIComponent(clean(n)).replace(/%20/g, '_');
+const inviteUrl = (token, name) => (PAGE_URL || 'https://claude.ai/…') + '#i-' + token + (name ? '~' + nameTag(name) : '');
 
 let db = null, isOwner = false, currentInvite = null, student = null;
 const MAX = 20;
@@ -556,10 +557,12 @@ async function studentByToken(token){
 async function loadInvite(token){
   currentInvite = null; $('guestBtn').disabled = true; $('guestMsg').textContent = '';
   if (!db){ $('inviter').textContent = 'Esta vista no puede guardar registros.'; return; }
-  const s = await studentByToken(token).catch(() => null);
+  const s = await studentByToken(token).catch(() => studentByToken(token)).catch(() => null);
+  if (s) setSobreInviter(s.full_name);
   if (!s){ $('inviter').textContent = 'No pudimos validar esta invitación. Pide al alumno un enlace actualizado.'; return; }
   const n = (await guestsOf(s.code)).length, max = s.max_guests ?? MAX;
   currentInvite = s;
+  store.set('ic26_inv_' + token, s.full_name);
   $('inviter').innerHTML = 'Invitación de: <strong>' + esc(s.full_name) + '</strong>';
   setSobreInviter(s.full_name);
   $('guestQuota').textContent = 'Cupos disponibles: ' + Math.max(0, max - n) + ' · Ingreso gratuito';
@@ -647,7 +650,7 @@ async function openPanel(code){
   await renderPanel();
 }
 async function renderPanel(){
-  const s = student, g = await guestsOf(s.code), max = s.max_guests ?? MAX, link = inviteUrl(s.invite_token);
+  const s = student, g = await guestsOf(s.code), max = s.max_guests ?? MAX, link = inviteUrl(s.invite_token, s.full_name);
   $('pName').textContent = '¡Hola, ' + s.full_name + '!';
   $('pStats').innerHTML = '<div class="stat"><strong>' + g.length + '</strong><span>Registrados</span></div><div class="stat"><strong>' + Math.max(0, max - g.length) + '</strong><span>Cupos libres</span></div><div class="stat"><strong>' + max + '</strong><span>Cupo máximo</span></div>';
   $('pLink').textContent = link;
@@ -702,7 +705,7 @@ $('aList').addEventListener('click', async ev => {
   const s = aStudents.find(x => x.code === b.dataset.code), m = $('aMsg'); m.className = 'msg'; m.textContent = '';
   const input = b.previousElementSibling;
   try {
-    if (b.dataset.act === 'copy'){ await navigator.clipboard.writeText(inviteUrl(s.invite_token)).catch(() => {}); b.textContent = '¡Copiado!'; return; }
+    if (b.dataset.act === 'copy'){ await navigator.clipboard.writeText(inviteUrl(s.invite_token, s.full_name)).catch(() => {}); b.textContent = '¡Copiado!'; return; }
     if (b.dataset.act === 'cupo'){
       const v = parseInt(input.value, 10); if (!(v >= 0 && v <= 100)) return m.textContent = 'El cupo debe estar entre 0 y 100.';
       await db.doc('students/' + s.code).update({max_guests: v}); m.className = 'msg ok'; m.textContent = 'Cupo actualizado para ' + s.full_name + '.'; return;
@@ -849,7 +852,7 @@ let setSobreInviter = () => {};
   const stop = e => e.preventDefault();
   sobre.addEventListener('wheel', stop, {passive:false}); sobre.addEventListener('touchmove', stop, {passive:false});
   scrollTo(0, 0);
-  if (/^#i-/.test(location.hash)) { sobre.classList.add('loading'); setTimeout(() => sobre.classList.remove('loading'), 3500); }
+  if (/^#i-[^~]*$/.test(location.hash)) { sobre.classList.add('loading'); setTimeout(() => sobre.classList.remove('loading'), 7000); }
   const fitName = () => {
     const el = $('sobreTitle'); if (!el) return; const base = sobre.querySelector('.stage').clientWidth * .118;
     let f = base; el.style.fontSize = f + 'px';
@@ -890,7 +893,14 @@ let setSobreInviter = () => {};
 })();
 
 /* ---------- inicio ---------- */
-const hashInvite = (location.hash.match(/^#i-([A-Za-z0-9-]{8,64})$/) || [])[1];
+const hashMatch = location.hash.match(/^#i-([A-Za-z0-9-]{8,64})(?:~(.{1,300}))?$/) || [];
+const hashInvite = hashMatch[1];
+if (hashInvite){
+  let quick = null;
+  try { quick = hashMatch[2] ? decodeURIComponent(hashMatch[2].replace(/_/g, '%20')) : null; } catch {}
+  quick = clean(quick || store.get('ic26_inv_' + hashInvite) || '').slice(0, 80);
+  if (quick) setSobreInviter(quick);   // al instante; luego se confirma con la base de datos
+}
 showTab(hashInvite ? 'inv' : 'alu', false);
 (async () => {
   db = await claude.use('db');

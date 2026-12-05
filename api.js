@@ -11,11 +11,15 @@
   const saveCred = (code, hash) => { const c = creds(); c[code] = hash; ls.set('ic26_cred', JSON.stringify(c)); };
   const auth = () => ({ admin: ls.get('ic26_admin') || undefined, students: creds() });
 
-  async function call(body){
-    let r;
-    try { r = await fetch(API, { method: 'POST', body: JSON.stringify(body), redirect: 'follow' }); }
-    catch { throw new Error('Sin conexión. Revisa tu internet e inténtalo de nuevo.'); }
-    let j; try { j = await r.json(); } catch { throw new Error('El servidor no respondió. Inténtalo en un momento.'); }
+  async function call(body, intento = 0){
+    let j;
+    try {
+      const r = await fetch(API, { method: 'POST', body: JSON.stringify(body), redirect: 'follow' });
+      j = await r.json();
+    } catch {
+      if (intento < 2 && ['get', 'list', 'isAdmin', 'checkPin'].includes(body.op)){ await new Promise(ok => setTimeout(ok, 700 * (intento + 1))); return call(body, intento + 1); }
+      throw new Error('Sin conexión con el servidor. Revisa tu internet e inténtalo de nuevo.');
+    }
     if (!j.ok) throw new Error(j.error || 'No se pudo completar.');
     return j;
   }
