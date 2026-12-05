@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ceremonia 2026 · Ingeniería Civil · UNHEVAL</title>
+<meta name="description" content="Estás invitado a la Ceremonia 2026 de Ingeniería Civil · UNHEVAL. Martes 22 de diciembre, 9:15 a. m., Teatrín de la UNHEVAL.">
+<meta name="theme-color" content="#5c0a19">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tienes una invitación · Ceremonia 2026">
+<meta property="og:description" content="Ingeniería Civil · UNHEVAL · Martes 22 de diciembre, 9:15 a. m. · Teatrín de la UNHEVAL">
+<meta property="og:image" content="https://djluxho2018-gif.github.io/ceremonia-ic-2026/img/compartir.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://djluxho2018-gif.github.io/ceremonia-ic-2026/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.png">
+<link rel="preload" as="image" href="img/sobre-fondo.jpg">
+<link rel="preload" as="image" href="img/sello.png">
+<style>
+@font-face{font-family:"Great Vibes";font-weight:400;font-display:swap;src:url(fonts/great-vibes-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Cinzel;font-weight:500;font-display:swap;src:url(fonts/cinzel-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Cinzel;font-weight:700;font-display:swap;src:url(fonts/cinzel-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Cinzel;font-weight:900;font-display:swap;src:url(fonts/cinzel-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:400;font-display:swap;src:url(fonts/montserrat-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:500;font-display:swap;src:url(fonts/montserrat-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:700;font-display:swap;src:url(fonts/montserrat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Montserrat;font-weight:800;font-display:swap;src:url(fonts/montserrat-latin-800-normal.woff2) format("woff2")}
+:root{color-scheme:dark;
+  --red:#930014;          /* rojo del logo principal */
+  --red-hi:#c8102e;
+  --red-soft:#ff6b7d;     /* rojo legible sobre fondo oscuro */
+  --silver:#eef0f4;
+  --silver-2:#b9bec8;
+  --ink:#0d0b0e;
+  --panel:rgba(22,16,20,.86);
+  --line:rgba(220,225,235,.22);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;color:var(--silver);font-family:Montserrat,system-ui,Arial,sans-serif;line-height:1.5;
+  background:
+    radial-gradient(ellipse at 15% -5%,rgba(147,0,20,.45),transparent 55%),
+    radial-gradient(ellipse at 100% 105%,rgba(147,0,20,.35),transparent 50%),
+    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/44px 44px,
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/44px 44px,
+    var(--ink);
+  background-attachment:fixed;
+}
+button,input{font:inherit}
+button,a.btn{
+  cursor:pointer;border:1px solid rgba(255,255,255,.35);border-radius:40px;
+  background:linear-gradient(135deg,var(--red-hi),var(--red) 60%,#5e000d);
+  color:#fff;font-weight:800;letter-spacing:.04em;padding:15px 26px;text-decoration:none;display:inline-block;
+  box-shadow:0 6px 22px rgba(147,0,20,.45);transition:transform .15s,filter .15s;
+}
+button:hover,a.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+button:disabled{opacity:.55;cursor:wait;transform:none}
+button:focus-visible,a.btn:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.secondary{background:transparent!important;border:1px solid var(--silver-2)!important;box-shadow:none!important;color:var(--silver)!important}
+.danger{background:#5c1620!important;box-shadow:none!important}
+h2{font-family:Cinzel,Georgia,serif;color:var(--silver);font-size:clamp(1.7rem,5vw,2.9rem);margin:.3em 0}
+h3{font-family:Cinzel,Georgia,serif;color:var(--silver);margin:.6em 0 .4em}
+.eyebrow{letter-spacing:.24em;color:var(--red-soft);font-weight:800;font-size:.85rem;margin:0}
+.note{font-size:.85rem;color:var(--silver-2)}
+section{padding:70px 20px;max-width:1000px;margin:auto;text-align:center}
+
+/* ---------------------------------------------------------- portada */
+header{min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;overflow:hidden;padding:24px 14px}
+.content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;max-width:900px}
+.uni{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.uni img{width:64px;height:auto;filter:drop-shadow(0 3px 8px #0008)}
+.uni span{font-family:Cinzel,serif;font-size:clamp(.68rem,2.2vw,.9rem);letter-spacing:.16em;color:var(--silver-2);text-align:left;line-height:1.35}
+.logo-main{width:min(330px,68vw,38svh);height:auto;margin:4px auto 0;filter:drop-shadow(0 10px 30px rgba(0,0,0,.7)) drop-shadow(0 0 40px rgba(200,16,46,.35))}
+.logo-wrap{position:relative}
+.logo-wrap:before{content:"";position:absolute;inset:8% 12%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 68%);z-index:-1}
+.career{font-family:Cinzel,serif;font-weight:700;font-size:clamp(1.25rem,4.6vw,2.4rem);letter-spacing:.2em;margin:10px 0 0;color:var(--silver);text-shadow:0 2px 14px #000}
+.career:after{content:"";display:block;width:60%;height:2px;margin:10px auto 0;background:linear-gradient(90deg,transparent,var(--red-hi),transparent)}
+.script{font-family:"Great Vibes",cursive;font-size:clamp(4.2rem,16vw,9rem);line-height:.95;margin:0;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.8),0 0 30px rgba(200,16,46,.35)}
+.year{font-family:Cinzel,serif;font-weight:900;font-size:clamp(2rem,7vw,3.6rem);letter-spacing:.12em;margin:-4px 0 6px;
+  background:linear-gradient(180deg,#fff,#c9ced8 55%,#8d939e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{font-size:clamp(1rem,3vw,1.45rem);letter-spacing:.1em;margin:6px 0 0}
+.when{margin:4px 0 16px;color:var(--silver-2)}
+.when b{color:#fff}
+.float{position:absolute;font-size:clamp(46px,9vw,105px);filter:drop-shadow(0 8px 15px #0009);z-index:1;animation:flotar 4.2s ease-in-out infinite}
+.f1{left:3%;bottom:8%}.f2{right:4%;top:12%;animation-delay:-1.4s}.f3{right:6%;bottom:9%;animation-delay:-2.7s}.f4{left:6%;top:11%;animation-delay:-3.3s}
+@keyframes flotar{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-18px) rotate(4deg)}}
+@keyframes entrada{from{opacity:0;transform:translateY(18px);filter:blur(7px)}to{opacity:1;transform:none;filter:none}}
+.content>*{animation:entrada .65s ease-out both}
+.content>:nth-child(2){animation-delay:.15s}.content>:nth-child(3){animation-delay:.3s}.content>:nth-child(4){animation-delay:.45s}
+.content>:nth-child(5){animation-delay:.55s}.content>:nth-child(6){animation-delay:.65s}.content>:nth-child(7){animation-delay:.75s}.content>:nth-child(8){animation-delay:.85s}
+@media(max-width:560px){.float{opacity:.55}.f1{left:-3%}.f2{right:-3%}.f3{right:-3%}.f4{left:-2%}}
+
+/* ------------------------------------------------------- invitación */
+#invitacion{position:relative;isolation:isolate}
+.invitation-heading{font-size:clamp(2.1rem,6vw,4.2rem);color:#fff;text-shadow:0 0 26px rgba(200,16,46,.6)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px auto;max-width:640px}
+.count{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--red-hi);padding:18px 4px;border-radius:16px}
+.num{display:block;font-family:Cinzel,serif;font-size:clamp(1.6rem,5vw,3rem);font-weight:900;color:#fff}
+.event-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px auto;max-width:1000px}
+.event-box{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px 12px;box-shadow:0 8px 30px #0005}
+.event-box strong{display:block;color:var(--red-soft);letter-spacing:.08em;margin-bottom:6px}
+#invitacion.magic-open .invitation-heading,#invitacion.magic-open .grid,#invitacion.magic-open .event-details{animation:llegada 1.3s ease both}
+@keyframes llegada{0%{opacity:0;transform:scale(.7);filter:blur(10px)}60%{opacity:1;filter:none;transform:scale(1.05)}100%{transform:none}}
+@media(max-width:640px){.event-details{grid-template-columns:1fr}.grid{gap:6px}.count{padding:12px 2px}}
+
+/* ------------------------------------------------------------- pestañas */
+.tabs{position:sticky;top:0;z-index:5;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:12px;background:rgba(13,11,14,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tabs button{padding:10px 16px;font-size:.86rem}
+.tabs button[aria-selected="false"]{background:transparent;box-shadow:none;border-color:var(--line)}
+.tab[hidden]{display:none}
+.tab{min-height:460px;scroll-margin-top:64px}
+@media(max-width:560px){.tabs{flex-wrap:nowrap;gap:5px;padding:8px 6px}.tabs button{padding:9px 10px;font-size:.74rem;letter-spacing:0}}
+.card{border:1px solid var(--line);border-radius:22px;background:var(--panel);padding:26px;margin:22px auto;max-width:660px;box-shadow:0 10px 35px #0005;text-align:left}
+.card.center{text-align:center}
+label{display:block;margin-top:14px;font-weight:500}
+input{width:100%;padding:14px;margin:6px 0 2px;background:#f7f7f9;border:0;border-radius:10px;color:#1a1418}
+.msg{min-height:26px;color:var(--red-soft);font-weight:700;margin:12px 0 0}
+.msg.ok{color:#9fe3b0}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.row button{padding:11px 18px;font-size:.88rem}
+.switch{display:flex;gap:6px;background:rgba(0,0,0,.35);padding:5px;border-radius:40px;margin:0 auto 6px;max-width:420px}
+.switch button{flex:1;padding:10px 8px;font-size:.85rem;box-shadow:none}
+.switch button[aria-pressed="false"]{background:transparent;border-color:transparent}
+.linkbox{display:flex;gap:8px;align-items:center;background:#0006;border:1px dashed var(--silver-2);border-radius:12px;padding:10px 12px;margin:8px 0;word-break:break-all;font-size:.86rem}
+.linkbox code{flex:1;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.stat{padding:14px 8px;border:1px solid var(--line);border-radius:14px;background:#0005;text-align:center}
+.stat strong{display:block;font-family:Cinzel,serif;font-size:1.7rem;color:#fff}
+.stat span{font-size:.78rem;color:var(--silver-2)}
+.guest{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 4px;border-bottom:1px solid var(--line)}
+.guest small{display:block;color:var(--silver-2)}
+.guest button{padding:7px 12px;font-size:.78rem;flex-shrink:0}
+.empty{padding:16px;border:1px dashed var(--silver-2);border-radius:12px;color:var(--silver-2)}
+.success{text-align:center;padding:30px 10px;animation:llegada 1.2s ease both}
+.success .big{font-family:Cinzel,serif;font-weight:900;font-size:clamp(1.9rem,6vw,3.4rem);color:#fff;text-shadow:0 0 22px rgba(200,16,46,.7);margin:12px 0}
+.success .sp{font-size:2.2rem;color:var(--red-soft)}
+.admin-student{padding:14px 4px;border-bottom:1px solid var(--line)}
+.admin-student p{margin:4px 0;color:var(--silver-2);font-size:.9rem}
+.admin-student ul{margin:8px 0;padding-left:20px}
+.admin-student li{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:3px 0}
+.admin-student li button{padding:4px 10px;font-size:.72rem}
+.admin-student .row{margin:8px 0}
+.admin-student .row button{padding:7px 12px;font-size:.76rem}
+.config-warning{background:#5c1620;border:1px solid var(--red-soft);color:#fff;padding:12px 16px;border-radius:12px;margin:14px auto;max-width:660px;font-size:.9rem}
+@media(max-width:520px){.stats{grid-template-columns:1fr 1fr 1fr}.stat strong{font-size:1.3rem}.card{padding:20px 16px}}
+footer{padding:36px 16px;text-align:center;color:var(--silver-2);font-size:.9rem;border-top:1px solid var(--line)}
+footer img{width:34px;vertical-align:middle;margin:0 6px}
+
+/* ------------------------------------------------- panel de apertura */
+#loading{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;background:rgba(13,11,14,.5);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);text-align:center;padding:24px}
+#loading.active{display:flex}
+#loading .sym{font-size:clamp(44px,9vw,66px);display:flex;gap:22px;justify-content:center}
+#loading .sym span{animation:grad 1.25s ease-in-out infinite alternate;filter:drop-shadow(0 0 14px rgba(200,16,46,.7))}
+#loading .sym span:nth-child(2){animation-delay:-.55s}
+#loading .t{font-family:Cinzel,serif;font-size:clamp(20px,5vw,30px);margin:18px 0 8px;color:#fff}
+@keyframes grad{from{transform:translateY(8px) scale(.94)}to{transform:translateY(-8px) scale(1.04)}}
+
+#musicToggle{position:fixed;right:16px;bottom:16px;z-index:99998;width:48px;height:48px;padding:0;border-radius:50%;display:grid;place-items:center;font-size:20px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>
+.inline{display:inline-flex;gap:6px;align-items:center}
+.inline input{width:96px;margin:0;padding:8px 10px;font-size:16px}
+header .btn{font-size:1rem}
+#demoPick .row button{padding:9px 14px;font-size:.82rem}
+.pass{margin:18px auto 8px;min-height:120px;display:grid;place-items:center}
+.pass img{width:min(100%,420px);height:auto;display:block;border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.65)}
+.pass .wait{color:var(--silver-2);font-size:.9rem}
+
+/* ---------- sobre de entrada ---------- */
+#sobre{touch-action:none;overscroll-behavior:contain}
+#sobre{position:fixed;inset:0;z-index:99990;display:grid;place-items:center;overflow:hidden;background:#0a0507;transition:opacity .9s ease,visibility .9s}
+#sobre.gone{opacity:0;visibility:hidden;pointer-events:none}
+.stage{--sw:min(100vw,calc(100vh*400/860),calc(100dvh*400/860));position:relative;width:var(--sw);height:calc(var(--sw)*2.15);overflow:hidden;background:#2a0710;box-shadow:0 0 80px rgba(147,0,20,.35)}
+@media (min-width:600px){.stage{--sw:min(100vw,calc(94vh*400/860),calc(94dvh*400/860));border-radius:18px}}
+
+/* ---- tarjeta ilustrada (debajo del sobre) ---- */
+.icard{position:absolute;inset:0}
+.icard svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.card-text{position:absolute;left:13%;right:13%;top:18.6%;display:flex;flex-direction:column;align-items:center;text-align:center;color:#fff;gap:calc(var(--sw)*.012)}
+.card-text>*{opacity:0;transform:translateY(8px);transition:opacity .9s ease,transform .9s ease}
+#sobre.reveal .card-text>*{opacity:1;transform:none}
+#sobre.reveal .card-text>*:nth-child(2){transition-delay:.15s}#sobre.reveal .card-text>*:nth-child(3){transition-delay:.3s}
+#sobre.reveal .card-text>*:nth-child(4){transition-delay:.45s}#sobre.reveal .card-text>*:nth-child(5){transition-delay:.6s}
+#sobre.reveal .card-text>*:nth-child(6){transition-delay:.75s}#sobre.reveal .card-text>*:nth-child(7){transition-delay:.9s}
+.c-logo{width:24%;height:auto;filter:drop-shadow(0 4px 14px rgba(0,0,0,.6))}
+.c-kicker{font-size:calc(var(--sw)*.026);font-weight:700;letter-spacing:.28em;color:#ecca78;margin-top:calc(var(--sw)*.02)}
+.c-name{font-family:"Great Vibes",cursive;font-size:calc(var(--sw)*.088);line-height:1.02;text-shadow:0 3px 18px rgba(200,16,46,.7)}
+.c-sub{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:calc(var(--sw)*.046);color:#ecdfe1}
+.c-ic{background:linear-gradient(90deg,#b98b2c,#f8e8a6 30%,#d4af37 55%,#f2d98a 75%,#a67c1a);-webkit-background-clip:text;background-clip:text;color:transparent;font-family:Cinzel,serif;font-weight:700;font-size:calc(var(--sw)*.04);letter-spacing:.12em;line-height:1.3}
+.c-date{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:calc(var(--sw)*.035);width:100%;font-family:Cinzel,serif;margin-top:calc(var(--sw)*.015)}
+.c-date span{font-size:calc(var(--sw)*.033);letter-spacing:.16em;padding:calc(var(--sw)*.012) 0;border-top:1px solid #d9b45a;border-bottom:1px solid #d9b45a}
+.c-date span:first-child{text-align:right}.c-date span:last-child{text-align:left}
+.c-date b{background:linear-gradient(180deg,#fbefc0,#d4af37 55%,#a67c1a);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .04em;font-size:calc(var(--sw)*.15);font-weight:500;line-height:.9}
+.c-day{font-family:Cinzel,serif;font-size:calc(var(--sw)*.03);letter-spacing:.3em;margin-top:calc(var(--sw)*-.01)}
+.c-place{font-family:"Cormorant Garamond",serif;font-size:calc(var(--sw)*.044);color:#f6e3e5}
+.card-go{position:absolute;left:50%;bottom:5.5%;transform:translate(-50%,10px);opacity:0;pointer-events:none;white-space:nowrap;
+  font:700 calc(var(--sw)*.032)/1 Montserrat,sans-serif;letter-spacing:.2em;color:#fff;padding:calc(var(--sw)*.04) calc(var(--sw)*.07);border-radius:999px;
+  background:linear-gradient(135deg,#c8102e,#930014);border:1.5px solid #e2c27a;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:opacity .8s ease,transform .8s ease;cursor:pointer}
+#sobre.ready .card-go{opacity:1;transform:translate(-50%,0);pointer-events:auto;animation:latido2 2.2s ease-in-out 1s infinite}
+.card-go:focus{outline:none}.card-go:focus-visible{outline:2px solid #e2c27a;outline-offset:4px}
+@keyframes latido2{0%,100%{box-shadow:0 10px 30px rgba(0,0,0,.5),0 0 0 0 rgba(200,16,46,.5)}50%{box-shadow:0 10px 30px rgba(0,0,0,.5),0 0 0 12px rgba(200,16,46,0)}}
+
+/* ---- cinta y moño ---- */
+.ribbon{position:absolute;top:60.6%;height:5.6%;width:51%;z-index:2;transition:transform 1.1s cubic-bezier(.55,0,.25,1),opacity 1.1s;
+  background:linear-gradient(180deg,#7d5a12 0%,#e9cf7d 20%,#b88a2a 42%,#fbefc0 60%,#c99a35 80%,#6f4f0e 100%);box-shadow:0 4px 8px rgba(0,0,0,.45)}
+.rib-l{left:0}.rib-r{right:0}
+.bow{position:absolute;z-index:3;left:50%;top:63.4%;width:72%;transform:translate(-50%,-48%);overflow:visible;filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}
+.bow g{transform-box:fill-box;transition:transform 1s cubic-bezier(.55,0,.3,1),opacity .9s ease}
+.bow .loop-l{transform-origin:100% 55%}.bow .loop-r{transform-origin:0 55%}
+.bow .tails{transform-origin:50% 0}.bow .knot{transform-origin:50% 50%}
+#sobre.untie .rib-l{transform:translateX(-102%);opacity:.0}
+#sobre.untie .rib-r{transform:translateX(102%);opacity:.0}
+#sobre.untie .bow .loop-l{transform:translate(-60%,-10%) rotate(-50deg) scale(.15);opacity:0}
+#sobre.untie .bow .loop-r{transform:translate(60%,-10%) rotate(50deg) scale(.15);opacity:0}
+#sobre.untie .bow .knot{transform:scale(0);opacity:0}
+#sobre.untie .bow .tails{transform:translateY(70%) scaleY(.4);opacity:0}
+
+/* ---- sobre ---- */
+.envelope{position:absolute;inset:0;z-index:5;transition:transform 1.25s cubic-bezier(.6,0,.35,1)}
+.env-body{position:absolute;inset:0;clip-path:polygon(0 7.46%,50% 40.76%,100% 7.46%,100% 100%,0 100%);background:#5c0a19 url(img/sobre-fondo.jpg) 0 0/100% 100% no-repeat}
+.env-front{position:absolute;left:5%;right:5%;top:51.5%;display:flex;flex-direction:column;align-items:center;text-align:center;color:#f4e4c9;transition:opacity .6s}
+.env-front .e1{font-family:"Great Vibes",cursive;font-size:calc(var(--sw)*.118);line-height:1.12;color:#f6e7cf;white-space:nowrap;max-width:100%;margin-top:calc(var(--sw)*.022);text-shadow:0 2px 3px rgba(40,0,8,.55),0 0 24px rgba(246,214,160,.18)}
+.env-front .e0{display:flex;align-items:center;gap:calc(var(--sw)*.04);font:500 calc(var(--sw)*.034)/1 Cinzel,serif;letter-spacing:.2em;color:#efdcbc;white-space:nowrap}
+.env-front .e0:before,.env-front .e0:after,.env-foot .hint:before,.env-foot .hint:after{content:"";width:calc(var(--sw)*.085);height:1px;background:linear-gradient(90deg,rgba(214,168,100,0),#d9ad6a 40%,#d9ad6a)}
+.env-front .e0:after,.env-foot .hint:after{transform:scaleX(-1)}
+.env-front .rule{position:relative;width:42%;height:1px;margin:calc(var(--sw)*.026) 0 calc(var(--sw)*.05);background:linear-gradient(90deg,rgba(214,168,100,0),#d9ad6a 22%,#d9ad6a 78%,rgba(214,168,100,0))}
+.env-front .rule:after{content:"";position:absolute;left:50%;top:50%;width:calc(var(--sw)*.022);aspect-ratio:1;transform:translate(-50%,-50%) rotate(45deg);border:1.5px solid #e2b877;background:#6a0c1c}
+.env-front .e2{font:500 calc(var(--sw)*.032)/1.4 Cinzel,serif;letter-spacing:.24em;color:#f1e0c4}
+.env-front .e3{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:calc(var(--sw)*.05);color:#fff}
+.env-foot{position:absolute;left:0;right:0;top:86.9%;display:flex;flex-direction:column;align-items:center;gap:calc(var(--sw)*.05);transition:opacity .4s}
+.env-foot .hint{display:flex;align-items:center;gap:calc(var(--sw)*.035);font:500 calc(var(--sw)*.03)/1 Cinzel,serif;letter-spacing:.2em;color:#f4e4c9;white-space:nowrap;animation:latido 2.2s ease-in-out infinite}
+.env-foot .brand{display:flex;align-items:center;gap:calc(var(--sw)*.035);font:500 calc(var(--sw)*.036)/1 Cinzel,serif;letter-spacing:.16em;color:#ead3b0}
+.env-foot .brand i{width:1px;height:calc(var(--sw)*.06);background:#c99a5b}
+.env-foot .brand img{width:calc(var(--sw)*.072);height:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.4))}
+@keyframes latido{0%,100%{opacity:.6}50%{opacity:1}}
+#sobre.loading .env-front,#sobre.loading .card-text .c-name{opacity:0}
+.flap-shadow{position:absolute;left:0;right:0;top:0;height:40.76%;clip-path:polygon(0 0,100% 0,100% 18.3%,50% 100%,0 18.3%);background:rgba(0,0,0,.35);filter:blur(5px);transform:translateY(5px);transition:opacity .4s;display:none}
+.env-flap{position:absolute;left:0;right:0;top:0;height:40.76%;transform-origin:50% 0;transform-style:preserve-3d;transition:transform 1.05s cubic-bezier(.45,0,.2,1);z-index:2}
+.flap-front,.flap-back{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,100% 18.3%,50% 100%,0 18.3%);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flap-front{background:#5c0a19 url(img/sobre-fondo.jpg) 0 0/100% calc(100% / .4076) no-repeat}
+.flap-back{transform:rotateX(180deg);background:
+  repeating-linear-gradient(45deg,rgba(236,235,232,.16) 0 1px,transparent 1px 16px),repeating-linear-gradient(-45deg,rgba(236,235,232,.16) 0 1px,transparent 1px 16px),
+  radial-gradient(ellipse at 50% 20%,#6a0012,#33000a)}
+.seal{position:absolute;z-index:4;left:50%;top:37.95%;width:calc(var(--sw)*.2933);aspect-ratio:1;transform:translate(-50%,-50%);border:0;padding:0;background:none;border-radius:50%;cursor:pointer;
+  filter:drop-shadow(0 8px 10px rgba(0,0,0,.5));transition:transform .55s ease,opacity .55s ease}
+.seal img{position:absolute;inset:0;width:100%;height:100%}
+.seal:after{content:"";position:absolute;inset:2%;border-radius:50%;border:1.5px solid rgba(240,213,138,.55);animation:onda 2s ease-out infinite;pointer-events:none}
+@keyframes onda{0%{transform:scale(.9);opacity:.9}100%{transform:scale(1.3);opacity:0}}
+.seal:hover,.seal:focus-visible{transform:translate(-50%,-50%) scale(1.06)}
+.seal:focus{outline:none}.seal:focus-visible{outline:2px solid #e2c27a;outline-offset:8px}
+
+/* ---- secuencia ---- */
+#sobre.opening .seal{transform:translate(-50%,-50%) scale(1.35);opacity:0;pointer-events:none}
+#sobre.opening .seal:after{display:none}
+#sobre.opening .env-foot{opacity:0}
+#sobre.opening .flap-shadow{opacity:0}
+#sobre.opening .env-flap{transform:rotateX(180deg);transition-delay:.3s}
+#sobre.slide .envelope{transform:translateY(146%);pointer-events:none}
+@media (prefers-reduced-motion:reduce){.env-foot .hint,.seal:after,#sobre.ready .card-go{animation:none}.envelope,.env-flap,.ribbon,.bow g,.card-text>*{transition-duration:.01s !important;transition-delay:0s !important}}
+.admin-login{max-width:360px;margin:0 auto;text-align:center}.admin-login button{width:100%;margin-top:10px}
+</style>
+</head>
+<body>
+<audio id="music" preload="none" src="musica.mp3"></audio><div id="sobre" role="dialog" aria-modal="true" aria-labelledby="sobreTitle">
+  <div class="stage">
+    <div class="icard">
+      <svg class="scene" viewBox="0 0 400 860" aria-hidden="true">
+  <defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8e8a6"/><stop offset=".3" stop-color="#d4af37"/><stop offset=".55" stop-color="#9c7419"/><stop offset=".78" stop-color="#f2d98a"/><stop offset="1" stop-color="#b98b2c"/></linearGradient><filter id="velvetC" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.5" numOctaves="2" seed="11" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 1.05" result="na"/><feComposite in="na" in2="SourceAlpha" operator="in" result="nc"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="nc"/></feMerge></filter><radialGradient id="sheenC" cx=".28" cy=".16" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></radialGradient><radialGradient id="vig" cx=".5" cy=".5" r=".72"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient><g id="corner" fill="none" stroke="url(#gold)" stroke-linecap="round"><path d="M24,78C24,44 44,24 78,24" stroke-width="1.4"/><path d="M32,104C28,58 58,28 104,32" stroke-width=".8"/><path d="M40,44c8,-8 20,-4 18,6c-2,7 -11,7 -11,1c0,-3 4,-4 5,-2" stroke-width="1.1"/><path d="M44,40c-8,8 -4,20 6,18c7,-2 7,-11 1,-11c-3,0 -4,4 -2,5" stroke-width="1.1"/><circle cx="24" cy="24" r="2.4" fill="url(#gold)" stroke="none"/></g>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12030a"/><stop offset=".33" stop-color="#2d0712"/><stop offset=".52" stop-color="#6e0f1f"/>
+      <stop offset=".66" stop-color="#b52a3d"/><stop offset=".73" stop-color="#e46d6b"/><stop offset=".765" stop-color="#f7b393"/><stop offset=".77" stop-color="#5a1020"/><stop offset="1" stop-color="#14040a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff1e2"/><stop offset=".35" stop-color="#ffc9a6" stop-opacity=".9"/><stop offset="1" stop-color="#ff8a7a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a0019"/><stop offset=".5" stop-color="#4c000f"/><stop offset="1" stop-color="#2c0008"/></linearGradient>
+    <linearGradient id="refl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd2b8" stop-opacity=".75"/><stop offset="1" stop-color="#ffd2b8" stop-opacity="0"/></linearGradient>
+    <clipPath id="archClip"><path d="M44,812V300A156,156 0 0 1 356,300V812Z"/></clipPath>
+    <pattern id="dam" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0,13H26M13,0V26" stroke="#d4af37" stroke-opacity=".08" stroke-width=".8"/><circle cx="13" cy="13" r="1.5" fill="#e6c46a" fill-opacity=".22"/></pattern>
+  </defs>
+  <rect width="400" height="860" fill="url(#paper)" filter="url(#velvetC)"/>
+  <rect width="400" height="860" fill="url(#dam)"/>
+  <rect width="400" height="860" fill="url(#sheenC)"/>
+  <rect width="400" height="860" fill="url(#vig)"/>
+  <g clip-path="url(#archClip)">
+    <rect width="400" height="860" fill="url(#sky)"/>
+    <circle cx="110" cy="183" r="1.3" fill="#fff" opacity="0.54"/><circle cx="61" cy="156" r="1" fill="#fff" opacity="0.73"/><circle cx="290" cy="221" r="1" fill="#fff" opacity="0.42"/><circle cx="89" cy="184" r="0.8" fill="#fff" opacity="0.82"/><circle cx="39" cy="355" r="1" fill="#fff" opacity="0.73"/><circle cx="96" cy="249" r="1" fill="#fff" opacity="0.30"/><circle cx="236" cy="365" r="0.8" fill="#fff" opacity="0.36"/><circle cx="191" cy="179" r="1" fill="#fff" opacity="0.25"/><circle cx="129" cy="376" r="1" fill="#fff" opacity="0.76"/><circle cx="203" cy="282" r="1" fill="#fff" opacity="0.51"/><circle cx="85" cy="248" r="0.6" fill="#fff" opacity="0.30"/><circle cx="187" cy="469" r="1.3" fill="#fff" opacity="0.67"/><circle cx="79" cy="366" r="0.6" fill="#fff" opacity="0.50"/><circle cx="99" cy="352" r="1" fill="#fff" opacity="0.36"/><circle cx="178" cy="338" r="0.8" fill="#fff" opacity="0.79"/><circle cx="64" cy="170" r="0.8" fill="#fff" opacity="0.42"/><circle cx="228" cy="426" r="0.6" fill="#fff" opacity="0.45"/><circle cx="90" cy="297" r="0.6" fill="#fff" opacity="0.46"/><circle cx="58" cy="459" r="1" fill="#fff" opacity="0.69"/><circle cx="356" cy="156" r="1" fill="#fff" opacity="0.44"/><circle cx="82" cy="359" r="0.6" fill="#fff" opacity="0.43"/><circle cx="95" cy="292" r="0.8" fill="#fff" opacity="0.40"/><circle cx="234" cy="201" r="0.6" fill="#fff" opacity="0.47"/><circle cx="185" cy="267" r="1" fill="#fff" opacity="0.85"/><circle cx="224" cy="291" r="0.8" fill="#fff" opacity="0.50"/><circle cx="101" cy="169" r="0.6" fill="#fff" opacity="0.69"/><circle cx="232" cy="461" r="0.6" fill="#fff" opacity="0.58"/><circle cx="228" cy="253" r="0.6" fill="#fff" opacity="0.32"/><circle cx="210" cy="398" r="1.3" fill="#fff" opacity="0.64"/><circle cx="98" cy="215" r="1.3" fill="#fff" opacity="0.50"/><circle cx="43" cy="285" r="0.8" fill="#fff" opacity="0.64"/><circle cx="175" cy="219" r="0.8" fill="#fff" opacity="0.27"/><circle cx="116" cy="228" r="0.8" fill="#fff" opacity="0.71"/><circle cx="172" cy="234" r="1" fill="#fff" opacity="0.28"/><circle cx="346" cy="331" r="1.3" fill="#fff" opacity="0.83"/><circle cx="252" cy="429" r="0.6" fill="#fff" opacity="0.55"/><circle cx="62" cy="217" r="0.8" fill="#fff" opacity="0.45"/><circle cx="253" cy="406" r="1" fill="#fff" opacity="0.74"/><circle cx="210" cy="360" r="1" fill="#fff" opacity="0.45"/><circle cx="163" cy="309" r="1" fill="#fff" opacity="0.83"/><circle cx="257" cy="164" r="0.8" fill="#fff" opacity="0.71"/><circle cx="122" cy="424" r="0.8" fill="#fff" opacity="0.66"/><circle cx="188" cy="301" r="1.3" fill="#fff" opacity="0.81"/><circle cx="104" cy="151" r="0.8" fill="#fff" opacity="0.26"/><circle cx="328" cy="187" r="1.3" fill="#fff" opacity="0.78"/><circle cx="217" cy="431" r="0.8" fill="#fff" opacity="0.35"/><circle cx="237" cy="412" r="1.3" fill="#fff" opacity="0.80"/><circle cx="179" cy="175" r="0.6" fill="#fff" opacity="0.54"/><circle cx="324" cy="345" r="0.8" fill="#fff" opacity="0.27"/><circle cx="57" cy="431" r="0.6" fill="#fff" opacity="0.43"/><circle cx="148" cy="174" r="1.3" fill="#fff" opacity="0.48"/><circle cx="298" cy="250" r="0.8" fill="#fff" opacity="0.71"/><circle cx="321" cy="278" r="0.6" fill="#fff" opacity="0.32"/><circle cx="241" cy="433" r="1.3" fill="#fff" opacity="0.50"/><circle cx="272" cy="292" r="0.8" fill="#fff" opacity="0.63"/>
+    <circle cx="200" cy="655" r="120" fill="url(#sun)"/>
+    <path d="M44,640 L70,618 L96,628 L130,600 L162,622 L190,606 L222,626 L256,598 L292,620 L322,604 L356,626 V662 H44Z" fill="#8f2436" opacity=".75"/>
+    <path d="M44,650 L84,632 L118,646 L150,628 L196,650 L240,634 L282,650 L318,630 L356,648 V664 H44Z" fill="#4a0d19"/>
+    <rect x="44" y="662" width="312" height="150" fill="#2a0711"/>
+    <g fill="#ffd2b8"><rect x="168" y="668" width="64" height="2.2" rx="1.1" opacity=".55"/><rect x="178" y="678" width="44" height="2" rx="1" opacity=".45"/><rect x="160" y="690" width="80" height="1.8" rx=".9" opacity=".3"/><rect x="184" y="702" width="32" height="1.6" rx=".8" opacity=".35"/><rect x="174" y="716" width="52" height="1.4" rx=".7" opacity=".2"/><rect x="190" y="732" width="20" height="1.2" rx=".6" opacity=".2"/></g>
+    <g fill="none" stroke="#ffcfb5" stroke-opacity=".22" stroke-width="1"><path d="M70,700h60M250,712h80M110,740h50M230,760h70M90,786h40"/></g>
+    <g stroke="#1a0408" fill="none">
+      <path d="M-10,600Q60,600 120,545Q200,720 280,545Q340,600 410,600" stroke-width="2.4"/>
+      <path d="M128,561.6V652M136,576.5V652M144,589.6V652M152,601.0V652M160,610.6V652M168,618.5V652M176,624.6V652M184,629.0V652M192,631.6V652M200,632.5V652M208,631.6V652M216,629.0V652M224,624.6V652M232,618.5V652M240,610.6V652M248,601.0V652M256,589.6V652M264,576.5V652M272,561.6V652M0,599.7V652M8,598.9V652M16,597.8V652M24,596.2V652M32,594.3V652M40,591.9V652M48,589.1V652M56,585.8V652M64,582.2V652M72,578.1V652M80,573.6V652M88,568.7V652M96,563.4V652M104,557.7V652M112,551.6V652M288,551.6V652M296,557.7V652M304,563.4V652M312,568.7V652M320,573.6V652M328,578.1V652M336,582.2V652M344,585.8V652M352,589.1V652M360,591.9V652M368,594.3V652M376,596.2V652M384,597.8V652M392,598.9V652M400,599.7V652" stroke-width=".8"/>
+      <path d="M116,545V676M124,545V676M276,545V676M284,545V676" stroke-width="3"/>
+      <path d="M114,566H126M114,604H126M274,566H286M274,604H286" stroke-width="2.4"/>
+    </g>
+    <rect x="-10" y="650" width="420" height="7" fill="#1a0408"/>
+    <g fill="#ffe3c8"><circle cx="70" cy="649" r="1.2"/><circle cx="160" cy="649" r="1.2"/><circle cx="240" cy="649" r="1.2"/><circle cx="330" cy="649" r="1.2"/><circle cx="120" cy="543" r="1.6"/><circle cx="280" cy="543" r="1.6"/></g>
+    <g stroke="#1a0408" stroke-opacity=".35" fill="none" transform="translate(0,1304) scale(1,-1)">
+      <path d="M120,545Q200,720 280,545" stroke-width="2"/><path d="M116,580V652M124,580V652M276,580V652M284,580V652" stroke-width="3"/>
+    </g>
+  </g>
+  <g fill="none" stroke="url(#gold)">
+    <path d="M44,812V300A156,156 0 0 1 356,300V812" stroke-width="2.2"/>
+    <path d="M34,822V300A166,166 0 0 1 366,300V822" stroke-width=".8" stroke-opacity=".7"/>
+    <rect x="12" y="12" width="376" height="836" rx="6" stroke-width="1.2"/>
+    <path d="M44,812H356" stroke-width="2.2"/>
+  </g>
+  <g fill="url(#gold)"><path d="M200,124l7,9-7,9-7-9z"/><circle cx="184" cy="134" r="1.8"/><circle cx="216" cy="134" r="1.8"/></g><use href="#corner"/><use href="#corner" transform="translate(400,0) scale(-1,1)"/><use href="#corner" transform="translate(0,860) scale(1,-1)"/><use href="#corner" transform="translate(400,860) scale(-1,-1)"/>
+  <text x="200" y="840" text-anchor="middle" fill="#e6c46a" font-family="Cinzel,serif" font-size="9" letter-spacing="3">UNHEVAL · PROMOCIÓN 2026</text>
+</svg>
+      <div class="card-text">
+        <img class="c-logo" src="img/logo-ingenieria-civil.webp" alt="">
+        <div class="c-kicker" id="cKicker">ESTÁS INVITADO A LA</div>
+        <div class="c-name" id="cName">Ceremonia 2026</div>
+        <div class="c-sub" id="cSub">de nuestra promoción</div>
+        <div class="c-ic">INGENIERÍA CIVIL</div>
+        <div><div class="c-date"><span>DICIEMBRE</span><b>22</b><span>2026</span></div><div class="c-day">MARTES</div></div>
+        <div class="c-place">9:15 a. m. · Teatrín de la UNHEVAL</div>
+      </div>
+      <div class="ribbon rib-l"></div><div class="ribbon rib-r"></div>
+      <svg class="bow" viewBox="0 0 220 150" aria-hidden="true">
+  <defs>
+    <linearGradient id="satin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7d6"/><stop offset=".35" stop-color="#d9b45a"/><stop offset=".6" stop-color="#f6e4a5"/><stop offset="1" stop-color="#8a6416"/></linearGradient>
+    <linearGradient id="satin2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2dc95"/><stop offset=".5" stop-color="#c39a3e"/><stop offset="1" stop-color="#7d5a12"/></linearGradient>
+  </defs>
+  <g class="tails">
+    <path d="M104,74 L76,146 L88,138 L96,149 L114,78Z" fill="url(#satin2)"/>
+    <path d="M116,74 L144,146 L132,138 L124,149 L106,78Z" fill="url(#satin2)"/>
+  </g>
+  <g class="loop-l">
+    <path d="M104,70 C80,26 18,8 10,46 C4,80 60,92 104,76Z" fill="url(#satin)"/>
+    <path d="M100,70 C78,40 34,30 28,50 C24,66 62,76 100,74Z" fill="#7d5a12" opacity=".35"/>
+  </g>
+  <g class="loop-r">
+    <path d="M116,70 C140,26 202,8 210,46 C216,80 160,92 116,76Z" fill="url(#satin)"/>
+    <path d="M120,70 C142,40 186,30 192,50 C196,66 158,76 120,74Z" fill="#7d5a12" opacity=".35"/>
+  </g>
+  <g class="knot"><rect x="98" y="58" width="24" height="30" rx="9" fill="url(#satin)"/><path d="M102,64h16" stroke="#fff" stroke-opacity=".8" stroke-width="2" stroke-linecap="round"/></g>
+</svg>
+      <button type="button" class="card-go" id="cardGo">VER INVITACIÓN ✦</button>
+    </div>
+    <div class="envelope" id="env">
+      <div class="env-body">
+        <div class="env-front">
+          <div class="e0" id="eKick">INGENIERÍA CIVIL · UNHEVAL</div>
+          <div class="e1" id="sobreTitle">Tienes una invitación</div>
+          <div class="rule" aria-hidden="true"></div>
+          <div class="e2" id="eFrom">A NUESTRA CEREMONIA 2026</div>
+        </div>
+        <div class="env-foot"><div class="hint">TOCA EL SELLO PARA ABRIR</div><div class="brand"><img src="img/logo-unheval.webp" alt=""><i></i>UNHEVAL</div></div>
+      </div>
+      <div class="flap-shadow"></div>
+      <div class="env-flap">
+        <div class="flap-front"></div>
+        <div class="flap-back"></div>
+      </div>
+      <button type="button" class="seal" id="sealBtn" aria-label="Abrir la invitación"><img src="img/sello.png" alt="">
+      </button>
+    </div>
+  </div>
+</div>
+<button id="musicToggle" type="button" aria-label="Activar música de fondo" title="Activar música de fondo">♫</button>
+
+<div id="loading" role="status" aria-live="polite"><div><div class="sym"><span>👷</span><span>🎓</span></div><div class="t">Estamos abriendo tu invitación…</div><div>Un momento especial está por comenzar.</div></div></div>
+
+<header>
+  <div class="float f1">👷‍♀️</div><div class="float f2">🎓</div><div class="float f3">👷‍♂️</div><div class="float f4">✨</div>
+  <div class="content">
+    <div class="uni"><img src="img/logo-unheval.webp" alt="Escudo de la UNHEVAL"><span>Universidad Nacional<br>Hermilio Valdizán</span></div>
+    <div class="logo-wrap"><img class="logo-main" src="img/logo-ingenieria-civil.webp" alt="Logo de Ingeniería Civil UNHEVAL"></div>
+    <p class="career">INGENIERÍA CIVIL</p>
+    <p class="script">Ceremonia</p>
+    <p class="year">2026</p>
+    <p class="subtitle">Una celebración para recordar</p>
+    <p class="when"><b>Martes 22 de diciembre</b> · 9:15 a. m. · Huánuco</p>
+    <button type="button" class="btn" id="openBtn">VER INVITACIÓN ✦</button>
+  </div>
+</header>
+
+<section id="invitacion">
+  <p class="eyebrow">UNA CELEBRACIÓN INOLVIDABLE</p>
+  <h2 class="invitation-heading">✦ ¡Estás invitado! ✦</h2>
+  <p>Acompáñanos en nuestra Ceremonia 2026 de Ingeniería Civil.</p>
+  <h2>Cuenta regresiva</h2>
+  <div class="grid">
+    <div class="count"><span class="num" id="days">--</span>Días</div>
+    <div class="count"><span class="num" id="hours">--</span>Horas</div>
+    <div class="count"><span class="num" id="minutes">--</span>Minutos</div>
+    <div class="count"><span class="num" id="seconds">--</span>Segundos</div>
+  </div>
+  <div class="event-details">
+    <div class="event-box"><strong>📅 FECHA</strong>Martes 22 de diciembre de 2026</div>
+    <div class="event-box"><strong>🕘 HORA</strong>9:15 a. m.</div>
+    <div class="event-box"><strong>📍 UBICACIÓN</strong>Teatrín de la UNHEVAL, Huánuco</div>
+  </div>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Teatr%C3%ADn%20UNHEVAL%20Hu%C3%A1nuco" target="_blank" rel="noopener">📍 CÓMO LLEGAR — GOOGLE MAPS</a>
+  <p class="note">El enlace busca el teatrín en Google Maps; verifica el punto exacto antes de asistir.</p>
+</section>
+
+<nav class="tabs" aria-label="Accesos de la ceremonia">
+  <button type="button" data-tab="inv">💌 Invitados</button>
+  <button type="button" data-tab="alu">🎓 Alumno</button>
+  <button type="button" data-tab="adm">🔒 Administrador</button>
+</nav>
+<div id="dbWarning" class="config-warning" hidden>El registro se activará en unos minutos. Vuelve a abrir este enlace más tarde.</div>
+
+<section class="tab" id="inv">
+  <p class="eyebrow">REGISTRO DE INVITADOS</p>
+  <h2>Confirma tu asistencia</h2>
+  <p>Solo escribe tu nombre completo. ¡No necesitas crear una cuenta!</p>
+  <div class="card center">
+    <div id="guestForm">
+      <p id="inviter">Para registrarte, abre el enlace que te envió el alumno que te invita.</p>
+      <div id="demoPick" hidden>
+        <p class="note">Vista previa: elige un alumno para simular su enlace de invitación.</p>
+        <div class="row" id="demoList" style="justify-content:center"></div>
+      </div>
+      <form id="guestF">
+        <label style="text-align:left">Tu nombre completo<input id="guestName" maxlength="120" autocomplete="name" placeholder="Ejemplo: María López"></label>
+        <button id="guestBtn" type="submit" style="margin-top:14px" disabled>CONFIRMAR MI ASISTENCIA</button>
+      </form>
+      <p class="msg" id="guestMsg" role="status"></p>
+      <p class="note" id="guestQuota">Ingreso gratuito</p>
+    </div>
+    <div id="guestDone" class="success" hidden>
+      <div class="sp">✦ ✧ ✦</div>
+      <div class="big">¡GRACIAS, TE ESPERAMOS!</div>
+      <p id="guestDoneText">Tu asistencia quedó registrada.</p>
+      <div class="pass" id="pass"><span class="wait">Preparando tu invitación…</span></div>
+      <div class="row" style="justify-content:center"><button type="button" id="passSave" disabled>Descargar mi invitación</button></div>
+      <p class="note" id="passNote">Guárdala en tu celular y compártela si deseas.</p>
+      <button type="button" class="secondary" id="guestAgain" style="margin-top:16px">Registrar a otra persona</button>
+    </div>
+  </div>
+</section>
+
+<section class="tab" id="alu" hidden>
+  <p class="eyebrow">ACCESO PARA ESTUDIANTES</p>
+  <h2>Mi enlace de invitación</h2>
+  <div id="studentAuth">
+    <p>Crea tu enlace, compártelo con tu familia y mira aquí quiénes se registraron.</p>
+    <div class="switch" role="group" aria-label="Opciones de acceso">
+      <button type="button" id="swNew" aria-pressed="true">Crear mi enlace</button>
+      <button type="button" id="swLogin" aria-pressed="false">Ya tengo mi enlace</button>
+    </div>
+    <form class="card" id="newForm">
+      <label>Nombre completo<input id="sName" maxlength="120" autocomplete="name" placeholder="Ejemplo: Juan Pérez Rojas"></label>
+      <label>Crea un PIN de 6 dígitos<input id="sPin" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password" placeholder="Lo usarás para volver a entrar"></label>
+      <label>Repite tu PIN<input id="sPin2" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"></label>
+      <button type="submit" id="sCreate" style="margin-top:16px">GENERAR MI ENLACE</button>
+      <p class="msg" id="sMsg" role="status"></p>
+      <p class="note">Recuerda tu nombre tal como lo escribiste y tu PIN: con ellos entras a tu panel desde cualquier celular.</p>
+    </form>
+    <form class="card" id="loginForm" hidden>
+      <label>Nombre completo<input id="lName" maxlength="120" autocomplete="name" placeholder="Tal como lo registraste"></label>
+      <label>PIN de 6 dígitos<input id="lPin" type="password" inputmode="numeric" maxlength="6" autocomplete="current-password"></label>
+      <button type="submit" id="lBtn" style="margin-top:16px">ENTRAR A MI PANEL</button>
+      <p class="msg" id="lMsg" role="status"></p>
+      <p class="note">¿Olvidaste tu PIN? Pide al organizador que lo restablezca.</p>
+    </form>
+  </div>
+  <div class="card" id="studentPanel" hidden>
+    <h3 id="pName"></h3>
+    <div class="stats" id="pStats"></div>
+    <h3>📨 Tu enlace para invitados</h3>
+    <p class="note">Envía este enlace a tus familiares. Cada uno solo escribe su nombre para registrarse.</p>
+    <div class="linkbox"><code id="pLink"></code></div>
+    <div class="row">
+      <button type="button" id="pCopy">Copiar enlace</button>
+      <a class="btn" id="pWhats" target="_blank" rel="noopener" href="#">Enviar por WhatsApp</a>
+      <button type="button" class="secondary" id="pTry">Probar mi enlace</button>
+    </div>
+    <h3>👥 Mis invitados</h3>
+    <div id="pGuests"></div>
+    <div class="row"><button type="button" class="secondary" id="pLogout">Cerrar panel</button></div>
+    <p class="note">Tu PIN es solo para ti; no lo compartas con tus invitados. Si eliminas un invitado se libera un cupo.</p>
+  </div>
+</section>
+
+<section class="tab" id="adm" hidden>
+  <p class="eyebrow">ACCESO EXCLUSIVO DEL ORGANIZADOR</p>
+  <h2>Administración</h2>
+  <div class="card center" id="adminLocked"><p>Escribe la clave de administrador.</p></div>
+  <div class="card" id="adminPanel" hidden>
+    <div class="stats" id="aStats"></div>
+    <div class="row"><button type="button" id="aExport">Exportar CSV para Excel</button></div>
+    <p class="msg" id="aMsg" role="status"></p>
+    <label>Buscar alumno o invitado<input id="aFilter" placeholder="Escribe un nombre"></label>
+    <div id="aList" style="max-height:640px;overflow:auto;margin-top:10px"></div>
+  </div>
+</section>
+
+<footer><img src="img/logo-unheval.webp" alt=""> CEREMONIA 2026 · Ingeniería Civil · UNHEVAL <img src="img/logo-ingenieria-civil.webp" alt=""></footer>
+
+<script src="config.js"></script>
+<script src="api.js"></script>
+<script>
+{
+const PAGE_URL = 'https://djluxho2018-gif.github.io/ceremonia-ic-2026/';   // dirección pública de esta página (se completa al publicar)
+const EVENT_DATE = '2026-12-22T09:15:00-05:00';
+const $ = id => document.getElementById(id);
+const esc = t => String(t ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const store = { get(k){ try { return localStorage.getItem(k); } catch { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch {} }, del(k){ try { localStorage.removeItem(k); } catch {} } };
+const fmtDate = d => d ? new Date(d).toLocaleString('es-PE',{dateStyle:'medium',timeStyle:'short'}) : '';
+const clean = t => String(t || '').trim().replace(/\s+/g,' ');
+const slug = t => clean(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,80);
+const newToken = () => (crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2));
+async function hashPin(code, pin){
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('ic26:' + code + ':' + pin));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2,'0')).join('');
+}
+const inviteUrl = token => (PAGE_URL || 'https://claude.ai/…') + '#i-' + token;
+
+let db = null, isOwner = false, currentInvite = null, student = null;
+const MAX = 20;
+
+/* ---------- pestañas ---------- */
+function showTab(id, scroll = true){
+  document.querySelectorAll('.tab').forEach(s => s.hidden = s.id !== id);
+  document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === id)));
+  if (scroll) goTo($(id), true);
+}
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+
+/* ---------- datos ---------- */
+async function guestsOf(code){
+  const q = await db.collection('guests').where('student','==',code).get();
+  return q.docs.map(d => ({id:d.id, ...d.data()})).sort((a,b) => String(a.created_at).localeCompare(String(b.created_at)));
+}
+async function studentByToken(token){
+  const inv = await db.doc('invites/' + token).get();
+  if (!inv.exists) return null;
+  const s = await db.doc('students/' + inv.data().code).get();
+  return s.exists ? s.data() : null;
+}
+
+/* ---------- invitados ---------- */
+async function loadInvite(token){
+  currentInvite = null; $('guestBtn').disabled = true; $('guestMsg').textContent = '';
+  if (!db){ $('inviter').textContent = 'Esta vista no puede guardar registros.'; return; }
+  const s = await studentByToken(token).catch(() => null);
+  if (!s){ $('inviter').textContent = 'No pudimos validar esta invitación. Pide al alumno un enlace actualizado.'; return; }
+  const n = (await guestsOf(s.code)).length, max = s.max_guests ?? MAX;
+  currentInvite = s;
+  $('inviter').innerHTML = 'Invitación de: <strong>' + esc(s.full_name) + '</strong>';
+  setSobreInviter(s.full_name);
+  $('guestQuota').textContent = 'Cupos disponibles: ' + Math.max(0, max - n) + ' · Ingreso gratuito';
+  $('guestBtn').disabled = n >= max;
+  if (n >= max) $('guestMsg').textContent = 'Esta invitación ya completó todos sus cupos.';
+}
+$('guestF').onsubmit = async e => {
+  e.preventDefault();
+  const s = currentInvite, name = clean($('guestName').value);
+  if (!s) return;
+  if (name.length < 3) return $('guestMsg').textContent = 'Escribe tu nombre completo.';
+  $('guestBtn').disabled = true; $('guestMsg').textContent = 'Registrando…';
+  try {
+    const list = await guestsOf(s.code);
+    if (list.length >= (s.max_guests ?? MAX)) throw new Error('Este alumno ya completó sus cupos.');
+    const ref = db.doc('guests/' + s.code + '__' + slug(name));
+    if ((await ref.get()).exists) throw new Error('Ese nombre ya está registrado en esta invitación.');
+    await ref.set({student: s.code, full_name: name, created_at: new Date().toISOString()});
+    renderPass({guest: name, student: s.full_name, n: list.length + 1});
+    $('guestDoneText').textContent = name + ', tu asistencia quedó registrada en la invitación de ' + s.full_name + '.';
+    $('guestForm').hidden = true; $('guestDone').hidden = false; $('guestName').value = ''; $('guestMsg').textContent = '';
+  } catch (err) { $('guestMsg').textContent = err.message || 'No se pudo registrar. Inténtalo de nuevo.'; }
+  $('guestBtn').disabled = false;
+};
+$('guestAgain').onclick = () => { $('guestDone').hidden = true; $('guestForm').hidden = false; if (currentInvite) loadInvite(currentInvite.invite_token); };
+
+/* vista previa: el organizador puede simular el enlace de cualquier alumno */
+async function renderDemoPick(){
+  if (!isOwner || currentInvite) { $('demoPick').hidden = true; return; }
+  const q = await db.collection('students').get();
+  if (q.empty){ $('demoPick').hidden = true; return; }
+  $('demoPick').hidden = false;
+  $('demoList').innerHTML = q.docs.map(d => '<button type="button" class="secondary" data-t="' + esc(d.data().invite_token) + '">' + esc(d.data().full_name) + '</button>').join('');
+  $('demoList').querySelectorAll('button').forEach(b => b.onclick = () => { $('demoPick').hidden = true; loadInvite(b.dataset.t); });
+}
+
+/* ---------- alumno ---------- */
+function setSwitch(isNew){
+  $('swNew').setAttribute('aria-pressed', String(isNew)); $('swLogin').setAttribute('aria-pressed', String(!isNew));
+  $('newForm').hidden = !isNew; $('loginForm').hidden = isNew;
+}
+$('swNew').onclick = () => setSwitch(true);
+$('swLogin').onclick = () => setSwitch(false);
+
+$('newForm').onsubmit = async e => {
+  e.preventDefault();
+  const m = $('sMsg'), name = clean($('sName').value), code = slug(name), pin = $('sPin').value;
+  if (!db) return m.textContent = 'Esta vista no puede guardar datos.';
+  if (name.length < 3) return m.textContent = 'Escribe tu nombre completo.';
+  if (code.length < 3) return m.textContent = 'Escribe tu nombre completo con letras.';
+  if (!/^\d{6}$/.test(pin)) return m.textContent = 'El PIN debe tener exactamente 6 dígitos.';
+  if (pin !== $('sPin2').value) return m.textContent = 'Los PIN no coinciden.';
+  $('sCreate').disabled = true; m.textContent = 'Generando…';
+  try {
+    const ref = db.doc('students/' + code);
+    if ((await ref.get()).exists) throw new Error('Ya existe un enlace con ese nombre. Usa «Ya tengo mi enlace» con tu PIN.');
+    const token = newToken();
+    await ref.set({code, full_name: name, pin_hash: await hashPin(code, pin), invite_token: token, max_guests: MAX, created_at: new Date().toISOString()});
+    await db.doc('invites/' + token).set({code});
+    $('sPin').value = $('sPin2').value = ''; m.textContent = '';
+    await openPanel(code);
+  } catch (err) { m.textContent = err.message || 'No se pudo crear el enlace.'; }
+  $('sCreate').disabled = false;
+};
+$('loginForm').onsubmit = async e => {
+  e.preventDefault();
+  const m = $('lMsg'), code = slug($('lName').value), pin = $('lPin').value;
+  m.className = 'msg';
+  if (!db) return m.textContent = 'Esta vista no puede leer datos.';
+  if (!code || !/^\d{6}$/.test(pin)) return m.textContent = 'Escribe tu nombre completo y tu PIN de 6 dígitos.';
+  $('lBtn').disabled = true; m.textContent = 'Verificando…';
+  const s = await db.doc('students/' + code).get().catch(() => null);
+  const h = await hashPin(code, pin);
+  const valid = s?.exists && (db.checkPin ? await db.checkPin(code, h).catch(() => false) : s.data().pin_hash === h);
+  if (!valid) m.textContent = 'Nombre o PIN incorrecto.';
+  else { $('lPin').value = ''; m.textContent = ''; await openPanel(code); }
+  $('lBtn').disabled = false;
+};
+
+async function openPanel(code){
+  const s = await db.doc('students/' + code).get();
+  if (!s.exists){ store.del('ic26_alumno'); return; }
+  student = s.data(); store.set('ic26_alumno', code);
+  $('studentAuth').hidden = true; $('studentPanel').hidden = false;
+  await renderPanel();
+}
+async function renderPanel(){
+  const s = student, g = await guestsOf(s.code), max = s.max_guests ?? MAX, link = inviteUrl(s.invite_token);
+  $('pName').textContent = '¡Hola, ' + s.full_name + '!';
+  $('pStats').innerHTML = '<div class="stat"><strong>' + g.length + '</strong><span>Registrados</span></div><div class="stat"><strong>' + Math.max(0, max - g.length) + '</strong><span>Cupos libres</span></div><div class="stat"><strong>' + max + '</strong><span>Cupo máximo</span></div>';
+  $('pLink').textContent = link;
+  $('pWhats').href = 'https://wa.me/?text=' + encodeURIComponent('🎓 ¡Te invito a mi Ceremonia 2026 de Ingeniería Civil – UNHEVAL!\n📅 Martes 22 de diciembre · 9:15 a. m. · Huánuco\n\nConfirma tu asistencia aquí (solo escribe tu nombre):\n' + link);
+  $('pGuests').innerHTML = g.length
+    ? g.map((x,i) => '<div class="guest"><div><strong>' + (i+1) + '. ' + esc(x.full_name) + '</strong><small>Registrado: ' + esc(fmtDate(x.created_at)) + '</small></div><button type="button" class="danger" data-id="' + esc(x.id) + '">Eliminar</button></div>').join('')
+    : '<div class="empty">Todavía no hay invitados registrados. Comparte tu enlace para que se registren.</div>';
+  $('pGuests').querySelectorAll('button').forEach(b => b.onclick = () => twoStep(b, async () => { await db.doc('guests/' + b.dataset.id).delete(); await renderPanel(); }));
+}
+$('pCopy').onclick = async () => {
+  try { await navigator.clipboard.writeText($('pLink').textContent); $('pCopy').textContent = '¡Enlace copiado!'; }
+  catch { getSelection().selectAllChildren($('pLink')); $('pCopy').textContent = 'Enlace seleccionado'; }
+  setTimeout(() => $('pCopy').textContent = 'Copiar enlace', 2000);
+};
+$('pTry').onclick = () => { showTab('inv'); $('guestDone').hidden = true; $('guestForm').hidden = false; loadInvite(student.invite_token); };
+$('pLogout').onclick = () => { student = null; store.del('ic26_alumno'); $('studentPanel').hidden = true; $('studentAuth').hidden = false; setSwitch(false); $('lMsg').className = 'msg ok'; $('lMsg').textContent = 'Panel cerrado.'; };
+
+/* confirmación en dos toques (sin ventanas emergentes) */
+function twoStep(btn, action){
+  if (btn.dataset.armed){ btn.disabled = true; btn.textContent = '…'; action().catch(e => { $('aMsg').textContent = e.message || 'No se pudo completar.'; }); return; }
+  const old = btn.textContent; btn.dataset.armed = '1'; btn.textContent = '¿Seguro? Toca otra vez';
+  setTimeout(() => { if (btn.isConnected){ delete btn.dataset.armed; btn.textContent = old; } }, 3500);
+}
+
+/* ---------- administrador ---------- */
+let aStudents = [], aGuests = [];
+function startAdmin(){
+  $('adminLocked').hidden = true; $('adminPanel').hidden = false;
+  db.collection('students').onSnapshot(q => { aStudents = q.docs.map(d => d.data()); renderAdmin(); }, () => {});
+  db.collection('guests').onSnapshot(q => { aGuests = q.docs.map(d => ({id:d.id, ...d.data()})); renderAdmin(); renderDemoPick(); }, () => {});
+}
+function renderAdmin(){
+  const cap = aStudents.reduce((n,s) => n + (s.max_guests ?? MAX), 0);
+  $('aStats').innerHTML = '<div class="stat"><strong>' + aStudents.length + '</strong><span>Alumnos</span></div><div class="stat"><strong>' + aGuests.length + '</strong><span>Invitados registrados</span></div><div class="stat"><strong>' + aGuests.length + ' / ' + cap + '</strong><span>Aforo usado</span></div>';
+  const q = $('aFilter').value.trim().toLocaleLowerCase('es');
+  const rows = aStudents.slice().sort((a,b) => a.full_name.localeCompare(b.full_name,'es')).map(s => ({...s, guests: aGuests.filter(g => g.student === s.code).sort((a,b) => String(a.created_at).localeCompare(String(b.created_at)))}))
+    .filter(s => !q || (s.full_name + ' ' + s.code).toLocaleLowerCase('es').includes(q) || s.guests.some(g => g.full_name.toLocaleLowerCase('es').includes(q)));
+  $('aList').innerHTML = rows.map(s =>
+    '<div class="admin-student"><strong>' + esc(s.full_name) + '</strong>' +
+    '<p>Invitados: ' + s.guests.length + ' / ' + (s.max_guests ?? MAX) + ' · Creado: ' + esc(fmtDate(s.created_at)) + '</p>' +
+    (s.guests.length ? '<ul>' + s.guests.map(g => '<li><span>' + esc(g.full_name) + ' <small class="note">· ' + esc(fmtDate(g.created_at)) + '</small></span><button type="button" class="danger" data-act="delGuest" data-id="' + esc(g.id) + '">Quitar</button></li>').join('') + '</ul>' : '<p class="note">Aún no registra invitados.</p>') +
+    '<div class="row">' +
+      '<button type="button" class="secondary" data-act="copy" data-code="' + esc(s.code) + '">Copiar enlace de invitados</button>' +
+      '<span class="inline"><input type="number" min="0" max="100" value="' + (s.max_guests ?? MAX) + '" aria-label="Cupo"><button type="button" class="secondary" data-act="cupo" data-code="' + esc(s.code) + '">Guardar cupo</button></span>' +
+      '<span class="inline"><input type="text" inputmode="numeric" maxlength="6" placeholder="Nuevo PIN" aria-label="Nuevo PIN"><button type="button" class="secondary" data-act="pin" data-code="' + esc(s.code) + '">Cambiar PIN</button></span>' +
+      '<button type="button" class="danger" data-act="delStudent" data-code="' + esc(s.code) + '">Eliminar alumno</button>' +
+    '</div></div>').join('') || '<p class="note">' + (aStudents.length ? 'No se encontraron resultados.' : 'Todavía no hay alumnos. Créalos desde la pestaña 🎓 Alumno.') + '</p>';
+}
+$('aFilter').addEventListener('input', renderAdmin);
+$('aList').addEventListener('click', async ev => {
+  const b = ev.target.closest('button[data-act]'); if (!b) return;
+  const s = aStudents.find(x => x.code === b.dataset.code), m = $('aMsg'); m.className = 'msg'; m.textContent = '';
+  const input = b.previousElementSibling;
+  try {
+    if (b.dataset.act === 'copy'){ await navigator.clipboard.writeText(inviteUrl(s.invite_token)).catch(() => {}); b.textContent = '¡Copiado!'; return; }
+    if (b.dataset.act === 'cupo'){
+      const v = parseInt(input.value, 10); if (!(v >= 0 && v <= 100)) return m.textContent = 'El cupo debe estar entre 0 y 100.';
+      await db.doc('students/' + s.code).update({max_guests: v}); m.className = 'msg ok'; m.textContent = 'Cupo actualizado para ' + s.full_name + '.'; return;
+    }
+    if (b.dataset.act === 'pin'){
+      const v = input.value.trim(); if (!/^\d{6}$/.test(v)) return m.textContent = 'El PIN debe tener 6 dígitos.';
+      await db.doc('students/' + s.code).update({pin_hash: await hashPin(s.code, v)}); input.value = ''; m.className = 'msg ok'; m.textContent = 'PIN cambiado. Entrégaselo a ' + s.full_name + '.'; return;
+    }
+    if (b.dataset.act === 'delGuest') return twoStep(b, () => db.doc('guests/' + b.dataset.id).delete());
+    if (b.dataset.act === 'delStudent') return twoStep(b, async () => {
+      for (const g of aGuests.filter(g => g.student === s.code)) await db.doc('guests/' + g.id).delete();
+      await db.doc('invites/' + s.invite_token).delete(); await db.doc('students/' + s.code).delete();
+    });
+  } catch (err) { m.textContent = err.message || 'No se pudo completar la acción.'; }
+});
+$('aExport').onclick = async () => {
+  const rows = [['Alumno','Invitado','Fecha de registro']];
+  aStudents.forEach(s => { const gs = aGuests.filter(g => g.student === s.code); gs.length ? gs.forEach(g => rows.push([s.full_name, g.full_name, fmtDate(g.created_at)])) : rows.push([s.full_name, '(sin invitados)', '']); });
+  const csv = '﻿' + rows.map(r => r.map(v => '"' + String(v).replaceAll('"','""') + '"').join(';')).join('\r\n');
+  const dl = await claude.use('downloads');
+  if (!dl){ $('aMsg').textContent = 'Esta vista no permite descargar archivos.'; return; }
+  dl.save({filename: 'invitados_ingenieria_civil_2026.csv', data: csv}).catch(() => {});
+};
+
+
+/* ---------- invitación personal (imagen) ---------- */
+let passBlob = null, passName = '';
+const loadImg = async src => {
+  const url = URL.createObjectURL(await (await fetch(src)).blob());   // blob: evita que el lienzo quede bloqueado
+  return new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = url; });
+};
+async function renderPass({guest, student, n}){
+  passBlob = null; passName = guest; $('passSave').disabled = true;
+  $('pass').innerHTML = '<span class="wait">Preparando tu invitación…</span>';
+  const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H;
+  const x = c.getContext('2d');
+  await Promise.all(['500 40px "Cormorant Garamond"','italic 500 40px "Cormorant Garamond"','40px "Great Vibes"','500 40px Cinzel','700 40px Cinzel','700 40px Montserrat']
+    .map(f => document.fonts.load(f).catch(() => {})));
+  const [gear, shield] = await Promise.all([loadImg('img/logo-ingenieria-civil.webp').catch(() => null), loadImg('img/logo-unheval.webp').catch(() => null)]);
+  const SIL = '#ecebe8', SIL2 = '#b8b4ad', RED = '#d11a33';
+  let g = x.createRadialGradient(W/2, -120, 40, W/2, -120, 1150); g.addColorStop(0, '#5c0012'); g.addColorStop(1, '#0c0809');
+  x.fillStyle = g; x.fillRect(0, 0, W, H);
+  g = x.createRadialGradient(W/2, H + 200, 40, W/2, H + 200, 820); g.addColorStop(0, 'rgba(147,0,20,.4)'); g.addColorStop(1, 'rgba(147,0,20,0)');
+  x.fillStyle = g; x.fillRect(0, 0, W, H);
+  x.strokeStyle = 'rgba(236,235,232,.5)'; x.lineWidth = 2; x.strokeRect(38, 38, W - 76, H - 76);
+  x.strokeStyle = 'rgba(236,235,232,.18)'; x.lineWidth = 1.5; x.strokeRect(52, 52, W - 104, H - 104);
+  const spaced = 'letterSpacing' in x;
+  const text = (t, y, font, color, sp = 0, maxW = 900) => {
+    x.font = font; x.fillStyle = color; x.textAlign = 'center';
+    if (spaced) x.letterSpacing = sp + 'px';
+    x.fillText(t, W/2 + (spaced ? sp/2 : 0), y, maxW);
+    if (spaced) x.letterSpacing = '0px';
+  };
+  const orn = y => {
+    const lg = (x0, x1) => { const gr = x.createLinearGradient(x0, 0, x1, 0); gr.addColorStop(0, 'rgba(236,235,232,0)'); gr.addColorStop(1, 'rgba(236,235,232,.6)'); return gr; };
+    x.lineWidth = 1.5;
+    x.strokeStyle = lg(W/2 - 170, W/2 - 22); x.beginPath(); x.moveTo(W/2 - 170, y); x.lineTo(W/2 - 22, y); x.stroke();
+    x.strokeStyle = lg(W/2 + 170, W/2 + 22); x.beginPath(); x.moveTo(W/2 + 22, y); x.lineTo(W/2 + 170, y); x.stroke();
+    x.save(); x.translate(W/2, y); x.rotate(Math.PI/4);
+    x.strokeStyle = 'rgba(236,235,232,.7)'; x.strokeRect(-10, -10, 20, 20); x.fillStyle = '#b3001b'; x.fillRect(-5, -5, 10, 10); x.restore();
+  };
+  if (shield) x.drawImage(shield, W/2 - 42, 92, 84, 84 * shield.height / shield.width);
+  text('UNIVERSIDAD NACIONAL HERMILIO VALDIZÁN', 222, '500 22px Cinzel', SIL2, 5);
+  if (gear) { const gw = 300, gh = gw * gear.height / gear.width; x.drawImage(gear, W/2 - gw/2, 250, gw, gh); }
+  text('INGENIERÍA CIVIL', 548, '500 36px Cinzel', SIL, 14);
+  text('Ceremonia', 668, '130px "Great Vibes"', '#ffffff');
+  text('2026', 738, '500 40px Cinzel', SIL, 20);
+  orn(790);
+  text('INVITACIÓN PERSONAL', 858, '700 20px Montserrat', SIL2, 8);
+  let size = 76; x.font = 'italic 500 ' + size + 'px "Cormorant Garamond"';
+  while (x.measureText(guest).width > 880 && size > 44) { size -= 2; x.font = 'italic 500 ' + size + 'px "Cormorant Garamond"'; }
+  text(guest, 940, 'italic 500 ' + size + 'px "Cormorant Garamond"', '#ffffff', 0, 900);
+  text('Invitación de ' + student, 996, 'italic 500 34px "Cormorant Garamond"', SIL2, 0, 880);
+  x.strokeStyle = 'rgba(236,235,232,.22)'; x.lineWidth = 1; x.beginPath(); x.moveTo(250, 1040); x.lineTo(W - 250, 1040); x.stroke();
+  text('MARTES 22 DE DICIEMBRE DE 2026', 1094, '500 27px Cinzel', SIL, 4);
+  text('9:15 A. M.', 1138, '500 27px Cinzel', SIL, 4);
+  text('Teatrín de la UNHEVAL · Huánuco', 1188, '500 34px "Cormorant Garamond"', SIL);
+  text('ASISTENCIA CONFIRMADA   ·   INVITADO N.º ' + String(n).padStart(2, '0'), 1262, '700 18px Montserrat', RED, 5);
+  const img = new Image(); img.alt = 'Invitación personal de ' + guest;
+  try { img.src = c.toDataURL('image/png'); } catch { $('pass').innerHTML = '<span class="wait">No se pudo crear la imagen en este dispositivo.</span>'; return; }
+  $('pass').replaceChildren(img);
+  c.toBlob(b => { passBlob = b; $('passSave').disabled = !b; }, 'image/png');
+}
+$('passSave').onclick = async () => {
+  if (!passBlob) return;
+  const dl = await claude.use('downloads');
+  if (!dl){ $('passNote').textContent = 'Mantén presionada la imagen para guardarla en tu celular.'; return; }
+  dl.save({filename: 'invitacion-ingenieria-civil-' + slug(passName) + '.png', data: passBlob})
+    .then(() => { $('passNote').textContent = '¡Listo! Tu invitación se guardó.'; })
+    .catch(() => { $('passNote').textContent = 'Si no se descargó, mantén presionada la imagen para guardarla.'; });
+};
+
+/* ---------- cuenta regresiva ---------- */
+function tick(){
+  const sec = Math.max(0, Math.floor((new Date(EVENT_DATE) - new Date()) / 1000));
+  $('days').textContent = Math.floor(sec / 86400);
+  $('hours').textContent = String(Math.floor(sec / 3600) % 24).padStart(2,'0');
+  $('minutes').textContent = String(Math.floor(sec / 60) % 60).padStart(2,'0');
+  $('seconds').textContent = String(sec % 60).padStart(2,'0');
+}
+tick(); setInterval(tick, 1000);
+
+
+/* ---------- ir a una sección (funciona aunque el visor no deje desplazar) ---------- */
+function goTo(el, smooth){
+  if (!el) return;
+  const y = () => el.getBoundingClientRect().top;
+  el.scrollIntoView({block:'start', behavior: smooth ? 'smooth' : 'instant'});
+  setTimeout(() => {
+    if (y() > 90){
+      const top = (document.scrollingElement || document.documentElement);
+      top.scrollTop = top.scrollTop + y();
+      window.scrollTo({top: window.scrollY + y(), behavior:'instant'});
+    }
+    setTimeout(() => {
+      if (y() > 90 && el.id === 'invitacion'){ document.querySelector('header').style.display = 'none'; window.scrollTo(0, 0); }
+    }, 120);
+  }, smooth ? 700 : 120);
+}
+
+/* ---------- abrir invitación ---------- */
+$('openBtn').onclick = () => {
+  const l = $('loading'), inv = $('invitacion');
+  l.classList.add('active'); playMusic();
+  setTimeout(() => { l.classList.remove('active'); inv.classList.remove('magic-open'); void inv.offsetWidth; inv.classList.add('magic-open'); goTo(inv); }, 1400);
+};
+
+/* ---------- música ---------- */
+const audio = $('music'), mbtn = $('musicToggle'); audio.volume = .28;
+let userPaused = false;
+const refreshMusic = () => { const on = !audio.paused; mbtn.textContent = on ? '🔊' : '♫'; mbtn.setAttribute('aria-label', on ? 'Silenciar música de fondo' : 'Activar música de fondo'); mbtn.title = mbtn.getAttribute('aria-label'); };
+function playMusic(){ if (userPaused || !audio.paused) return; audio.preload = 'auto'; if (audio.currentTime < 10) { try { audio.currentTime = 10; } catch {} } audio.play().then(refreshMusic).catch(refreshMusic); }
+audio.addEventListener('loadedmetadata', () => { if (audio.currentTime < 10) audio.currentTime = 10; });
+audio.addEventListener('ended', () => { audio.currentTime = 10; playMusic(); });
+audio.addEventListener('pause', refreshMusic); audio.addEventListener('play', refreshMusic);
+mbtn.onclick = () => { if (!audio.paused){ userPaused = true; audio.pause(); } else { userPaused = false; playMusic(); } };
+document.addEventListener('pointerdown', e => { if (!e.target.closest('#musicToggle')) playMusic(); }, {once:true, capture:true});
+
+
+/* ---------- sobre de entrada ---------- */
+let setSobreInviter = () => {};
+(() => {
+  const sobre = $('sobre'); if (!sobre) return;
+  const stop = e => e.preventDefault();
+  sobre.addEventListener('wheel', stop, {passive:false}); sobre.addEventListener('touchmove', stop, {passive:false});
+  scrollTo(0, 0);
+  if (/^#i-/.test(location.hash)) { sobre.classList.add('loading'); setTimeout(() => sobre.classList.remove('loading'), 3500); }
+  const fitName = () => {
+    const el = $('sobreTitle'); if (!el) return; const base = sobre.querySelector('.stage').clientWidth * .118;
+    let f = base; el.style.fontSize = f + 'px';
+    while (el.scrollWidth > el.clientWidth + 1 && f > base * .55){ f *= .95; el.style.fontSize = f + 'px'; }
+  };
+  document.fonts && document.fonts.ready.then(fitName); addEventListener('resize', fitName);
+  setSobreInviter = name => {
+    if (!document.body.contains(sobre)) return;
+    $('eKick').textContent = 'INVITACIÓN DE';
+    $('sobreTitle').textContent = name; fitName();
+    $('eFrom').textContent = 'PARA SU CEREMONIA 2026';
+    $('cKicker').textContent = 'INVITACIÓN DE';
+    $('cName').textContent = name;
+    $('cSub').textContent = 'para celebrar su Ceremonia 2026';
+    sobre.classList.remove('loading');
+  };
+  const fast = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let opened = false;
+  const open = () => {
+    if (opened) return; opened = true;
+    playMusic();
+    const t = fast ? [0, 0, 0, 0] : [1250, 3400, 4300, 5800];
+    sobre.classList.add('opening');
+    setTimeout(() => sobre.classList.add('slide'), t[0]);
+    setTimeout(() => sobre.classList.add('untie'), t[1]);
+    setTimeout(() => sobre.classList.add('reveal'), t[2]);
+    setTimeout(() => { sobre.classList.add('ready'); $('cardGo').focus({preventScroll:true}); }, t[3]);
+  };
+  $('sealBtn').addEventListener('click', open);
+  $('env').addEventListener('click', open);
+  $('cardGo').addEventListener('click', () => {
+    sobre.classList.add('gone');
+    setTimeout(() => {
+      sobre.remove();
+      const inv = $('invitacion'); inv.classList.remove('magic-open'); void inv.offsetWidth; inv.classList.add('magic-open'); goTo(inv);
+    }, 900);
+  });
+})();
+
+/* ---------- inicio ---------- */
+const hashInvite = (location.hash.match(/^#i-([A-Za-z0-9-]{8,64})$/) || [])[1];
+showTab(hashInvite ? 'inv' : 'alu', false);
+(async () => {
+  db = await claude.use('db');
+  const user = await claude.use('user');
+  isOwner = (await user?.isOwner()) ?? false;
+  if (!db){ $('dbWarning').hidden = false; return; }
+  if (hashInvite) await loadInvite(hashInvite);
+  if (isOwner){ startAdmin(); await renderDemoPick(); }
+  const saved = store.get('ic26_alumno');
+  if (saved) openPanel(saved).catch(() => {});
+})();
+}
+</script>
+</body>
+</html>
