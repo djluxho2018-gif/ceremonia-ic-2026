@@ -176,6 +176,17 @@ header .btn{font-size:1rem}
 #sobre.gone{opacity:0;visibility:hidden;pointer-events:none}
 .stage{--sw:min(100vw,calc(100vh*400/860),calc(100dvh*400/860));position:relative;width:var(--sw);height:calc(var(--sw)*2.15);overflow:hidden;background:#2a0710;box-shadow:0 0 80px rgba(147,0,20,.35)}
 @media (min-width:600px){.stage{--sw:min(100vw,calc(94vh*400/860),calc(94dvh*400/860));border-radius:18px}}
+.desk-corner{display:none}
+@media (min-aspect-ratio:3/4){
+  #sobre{--cw:clamp(130px,26vmin,300px);background:#2a040c url(img/terciopelo.jpg) center/cover no-repeat}
+  #sobre:before,#sobre:after{content:"";position:absolute;pointer-events:none;border-radius:10px}
+  #sobre:before{inset:calc(var(--cw)*.06);border:1.5px solid rgba(226,184,119,.8)}
+  #sobre:after{inset:calc(var(--cw)*.06 + 7px);border:1px solid rgba(226,184,119,.3)}
+  .desk-corner{display:block;position:absolute;width:var(--cw);height:auto;pointer-events:none;opacity:.9}
+  .desk-corner.c1{left:0;top:0}.desk-corner.c2{right:0;top:0;transform:scaleX(-1)}
+  .desk-corner.c3{left:0;bottom:0;transform:scaleY(-1)}.desk-corner.c4{right:0;bottom:0;transform:scale(-1,-1)}
+  .stage{--sw:min(100vw,calc(90vh*400/860),calc(90dvh*400/860));border-radius:12px;box-shadow:0 30px 70px rgba(0,0,0,.7),0 0 0 1px rgba(226,184,119,.35),0 0 120px rgba(200,40,60,.25)}
+}
 
 /* ---- tarjeta ilustrada (debajo del sobre) ---- */
 .icard{position:absolute;inset:0}
@@ -266,6 +277,7 @@ header .btn{font-size:1rem}
 </head>
 <body>
 <audio id="music" preload="none" src="musica.mp3"></audio><div id="sobre" role="dialog" aria-modal="true" aria-labelledby="sobreTitle">
+  <img class="desk-corner c1" src="img/esquina.png" alt=""><img class="desk-corner c2" src="img/esquina.png" alt=""><img class="desk-corner c3" src="img/esquina.png" alt=""><img class="desk-corner c4" src="img/esquina.png" alt="">
   <div class="stage">
     <div class="icard">
       <svg class="scene" viewBox="0 0 400 860" aria-hidden="true">
