@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Ceremonia 2026 · Ingeniería Civil · UNHEVAL</title>
+<title>Ceremonia de Graduación 2026 · Ingeniería Civil · UNHEVAL</title>
 <meta name="description" content="Estás invitado a la Ceremonia 2026 de Ingeniería Civil · UNHEVAL. Martes 22 de diciembre, 9:15 a. m., Teatrín de la UNHEVAL.">
 <meta name="theme-color" content="#5c0a19">
 <meta property="og:type" content="website">
@@ -17,159 +17,188 @@
 <link rel="preload" as="image" href="img/sobre-fondo.jpg">
 <link rel="preload" as="image" href="img/sello.png">
 <style>
+/* VOICE  occasion: formal academic ceremony, hushed and elegant
+   IDEA   engraved stationery of a university invitation, with an engineer's line drawing
+   PICTURE a fine-line suspension bridge drawn across the foot of the opening screen
+   COLOUR near-black wine ground, ivory-silver ink, the logo's crimson #930014 as the single accent
+   TYPE   Cinzel (engraved caps) + Cormorant Garamond (italic prose) + Montserrat (small UI); Great Vibes only for «Ceremonia»
+   LAYOUT laptop: framed full-screen cover with nav, then letter + countdown side by side, three detail columns, RSVP panel; phone: one column, same order */
 @font-face{font-family:"Great Vibes";font-weight:400;font-display:swap;src:url(fonts/great-vibes-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:Cinzel;font-weight:500;font-display:swap;src:url(fonts/cinzel-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:Cinzel;font-weight:700;font-display:swap;src:url(fonts/cinzel-latin-700-normal.woff2) format("woff2")}
-@font-face{font-family:Cinzel;font-weight:900;font-display:swap;src:url(fonts/cinzel-latin-900-normal.woff2) format("woff2")}
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
 @font-face{font-family:Montserrat;font-weight:400;font-display:swap;src:url(fonts/montserrat-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:Montserrat;font-weight:500;font-display:swap;src:url(fonts/montserrat-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:Montserrat;font-weight:700;font-display:swap;src:url(fonts/montserrat-latin-700-normal.woff2) format("woff2")}
-@font-face{font-family:Montserrat;font-weight:800;font-display:swap;src:url(fonts/montserrat-latin-800-normal.woff2) format("woff2")}
-:root{color-scheme:dark;
-  --red:#930014;          /* rojo del logo principal */
-  --red-hi:#c8102e;
-  --red-soft:#ff6b7d;     /* rojo legible sobre fondo oscuro */
-  --silver:#eef0f4;
-  --silver-2:#b9bec8;
-  --ink:#0d0b0e;
-  --panel:rgba(22,16,20,.86);
-  --line:rgba(220,225,235,.22);
-}
-*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0b0708;--bg2:#120b0d;--panel:#150d10;--ink:#efece6;--mute:#a9a199;--line:rgba(239,236,230,.14);--line2:rgba(239,236,230,.32);--red:#930014;--red2:#c8102e;--gut:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0;font-variant-numeric:lining-nums}
 html{scroll-behavior:smooth}
-body{
-  margin:0;color:var(--silver);font-family:Montserrat,system-ui,Arial,sans-serif;line-height:1.5;
-  background:
-    radial-gradient(ellipse at 15% -5%,rgba(147,0,20,.45),transparent 55%),
-    radial-gradient(ellipse at 100% 105%,rgba(147,0,20,.35),transparent 50%),
-    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/44px 44px,
-    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/44px 44px,
-    var(--ink);
-  background-attachment:fixed;
-}
-button,input{font:inherit}
-button,a.btn{
-  cursor:pointer;border:1px solid rgba(255,255,255,.35);border-radius:40px;
-  background:linear-gradient(135deg,var(--red-hi),var(--red) 60%,#5e000d);
-  color:#fff;font-weight:800;letter-spacing:.04em;padding:15px 26px;text-decoration:none;display:inline-block;
-  box-shadow:0 6px 22px rgba(147,0,20,.45);transition:transform .15s,filter .15s;
-}
-button:hover,a.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
-button:disabled{opacity:.55;cursor:wait;transform:none}
-button:focus-visible,a.btn:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.secondary{background:transparent!important;border:1px solid var(--silver-2)!important;box-shadow:none!important;color:var(--silver)!important}
-.danger{background:#5c1620!important;box-shadow:none!important}
-h2{font-family:Cinzel,Georgia,serif;color:var(--silver);font-size:clamp(1.7rem,5vw,2.9rem);margin:.3em 0}
-h3{font-family:Cinzel,Georgia,serif;color:var(--silver);margin:.6em 0 .4em}
-.eyebrow{letter-spacing:.24em;color:var(--red-soft);font-weight:800;font-size:.85rem;margin:0}
-.note{font-size:.85rem;color:var(--silver-2)}
-section{padding:70px 20px;max-width:1000px;margin:auto;text-align:center}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.caps{font-family:Cinzel,Georgia,serif;letter-spacing:.32em;text-transform:uppercase}
+.kicker{font:700 .7rem/1 Montserrat,sans-serif;letter-spacing:.38em;text-transform:uppercase;color:var(--mute);margin:0 0 18px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
+.band{padding-block:clamp(64px,9vw,120px);position:relative}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:22px auto;width:min(240px,60%)}
+.orn span{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--line2))}
+.orn span:last-child{transform:scaleX(-1)}
+.orn i{width:7px;height:7px;transform:rotate(45deg);background:var(--red2);outline:1px solid var(--line2);outline-offset:3px}
 
-/* ---------------------------------------------------------- portada */
-header{min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;overflow:hidden;padding:24px 14px}
-.content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;max-width:900px}
-.uni{display:flex;align-items:center;gap:12px;margin-bottom:6px}
-.uni img{width:64px;height:auto;filter:drop-shadow(0 3px 8px #0008)}
-.uni span{font-family:Cinzel,serif;font-size:clamp(.68rem,2.2vw,.9rem);letter-spacing:.16em;color:var(--silver-2);text-align:left;line-height:1.35}
-.logo-main{width:min(330px,68vw,38svh);height:auto;margin:4px auto 0;filter:drop-shadow(0 10px 30px rgba(0,0,0,.7)) drop-shadow(0 0 40px rgba(200,16,46,.35))}
-.logo-wrap{position:relative}
-.logo-wrap:before{content:"";position:absolute;inset:8% 12%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.22),transparent 68%);z-index:-1}
-.career{font-family:Cinzel,serif;font-weight:700;font-size:clamp(1.25rem,4.6vw,2.4rem);letter-spacing:.2em;margin:10px 0 0;color:var(--silver);text-shadow:0 2px 14px #000}
-.career:after{content:"";display:block;width:60%;height:2px;margin:10px auto 0;background:linear-gradient(90deg,transparent,var(--red-hi),transparent)}
-.script{font-family:"Great Vibes",cursive;font-size:clamp(4.2rem,16vw,9rem);line-height:.95;margin:0;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.8),0 0 30px rgba(200,16,46,.35)}
-.year{font-family:Cinzel,serif;font-weight:900;font-size:clamp(2rem,7vw,3.6rem);letter-spacing:.12em;margin:-4px 0 6px;
-  background:linear-gradient(180deg,#fff,#c9ced8 55%,#8d939e);-webkit-background-clip:text;background-clip:text;color:transparent}
-.subtitle{font-size:clamp(1rem,3vw,1.45rem);letter-spacing:.1em;margin:6px 0 0}
-.when{margin:4px 0 16px;color:var(--silver-2)}
-.when b{color:#fff}
-.float{position:absolute;font-size:clamp(46px,9vw,105px);filter:drop-shadow(0 8px 15px #0009);z-index:1;animation:flotar 4.2s ease-in-out infinite}
-.f1{left:3%;bottom:8%}.f2{right:4%;top:12%;animation-delay:-1.4s}.f3{right:6%;bottom:9%;animation-delay:-2.7s}.f4{left:6%;top:11%;animation-delay:-3.3s}
-@keyframes flotar{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-18px) rotate(4deg)}}
-@keyframes entrada{from{opacity:0;transform:translateY(18px);filter:blur(7px)}to{opacity:1;transform:none;filter:none}}
-.content>*{animation:entrada .65s ease-out both}
-.content>:nth-child(2){animation-delay:.15s}.content>:nth-child(3){animation-delay:.3s}.content>:nth-child(4){animation-delay:.45s}
-.content>:nth-child(5){animation-delay:.55s}.content>:nth-child(6){animation-delay:.65s}.content>:nth-child(7){animation-delay:.75s}.content>:nth-child(8){animation-delay:.85s}
-@media(max-width:560px){.float{opacity:.55}.f1{left:-3%}.f2{right:-3%}.f3{right:-3%}.f4{left:-2%}}
+/* botones */
+.btn,button{font:700 .74rem/1 Montserrat,sans-serif;letter-spacing:.24em;text-transform:uppercase;cursor:pointer;border-radius:0;padding:17px 30px;border:1px solid var(--line2);background:transparent;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;transition:background .2s,border-color .2s,color .2s}
+.btn:hover,button:hover{border-color:var(--ink);background:rgba(239,236,230,.06)}
+.btn.solid,button.solid{background:var(--red);border-color:var(--red);color:#fff}
+.btn.solid:hover,button.solid:hover{background:#a8001a;border-color:#a8001a}
+button:disabled{opacity:.5;cursor:wait}
+button:focus-visible,.btn:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.danger{border-color:rgba(200,16,46,.6)!important;color:#ff9aa6!important}
 
-/* ------------------------------------------------------- invitación */
-#invitacion{position:relative;isolation:isolate}
-.invitation-heading{font-size:clamp(2.1rem,6vw,4.2rem);color:#fff;text-shadow:0 0 26px rgba(200,16,46,.6)}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px auto;max-width:640px}
-.count{background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--red-hi);padding:18px 4px;border-radius:16px}
-.num{display:block;font-family:Cinzel,serif;font-size:clamp(1.6rem,5vw,3rem);font-weight:900;color:#fff}
-.event-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px auto;max-width:1000px}
-.event-box{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px 12px;box-shadow:0 8px 30px #0005}
-.event-box strong{display:block;color:var(--red-soft);letter-spacing:.08em;margin-bottom:6px}
-#invitacion.magic-open .invitation-heading,#invitacion.magic-open .grid,#invitacion.magic-open .event-details{animation:llegada 1.3s ease both}
-@keyframes llegada{0%{opacity:0;transform:scale(.7);filter:blur(10px)}60%{opacity:1;filter:none;transform:scale(1.05)}100%{transform:none}}
-@media(max-width:640px){.event-details{grid-template-columns:1fr}.grid{gap:6px}.count{padding:12px 2px}}
+/* portada */
+.cover{min-height:100svh;position:relative;display:grid;grid-template-rows:auto 1fr;overflow:hidden;
+  background:radial-gradient(ellipse 70% 60% at 50% 38%,rgba(147,0,20,.42),transparent 70%),radial-gradient(ellipse at 50% 120%,rgba(147,0,20,.25),transparent 60%),var(--bg)}
+.frame{position:absolute;inset:clamp(12px,2vw,26px);border:1px solid var(--line2);pointer-events:none;z-index:3}
+.frame:before{content:"";position:absolute;inset:6px;border:1px solid var(--line)}
+.frame i{position:absolute;width:28px;height:28px;border:1px solid var(--ink)}
+.frame i:nth-child(1){top:-4px;left:-4px;border-right:0;border-bottom:0}
+.frame i:nth-child(2){top:-4px;right:-4px;border-left:0;border-bottom:0}
+.frame i:nth-child(3){bottom:-4px;left:-4px;border-right:0;border-top:0}
+.frame i:nth-child(4){bottom:-4px;right:-4px;border-left:0;border-top:0}
+.nav{position:relative;z-index:4;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:clamp(28px,3.4vw,44px) calc(var(--gut) + 14px) 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:42px;height:auto}
+.brand span{font:500 .72rem/1.35 Cinzel,serif;letter-spacing:.2em;color:var(--mute)}
+.brand b{display:block;color:var(--ink);font-weight:500}
+.nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+.nav ul a,.nav ul button{font:500 .68rem/1 Montserrat,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--mute);text-decoration:none;padding:6px 0;border:0;background:none}
+.nav ul a:hover,.nav ul button:hover{color:var(--ink);background:none}
+.nav ul .cta{border:1px solid var(--line2);padding:12px 18px;font-size:.64rem;color:var(--ink)}
+.nav ul .cta:hover{border-color:var(--ink)}
+.hero{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px var(--gut) clamp(150px,18vw,230px)}
+.hero .logo{width:clamp(150px,17vw,220px);height:auto;filter:drop-shadow(0 18px 36px rgba(0,0,0,.6))}
+.hero .career{font:500 clamp(.9rem,1.9vw,1.25rem)/1 Cinzel,serif;letter-spacing:.5em;margin:26px 0 0;padding-left:.5em}
+.hero .script{font:400 clamp(3.1rem,8.4vw,6.6rem)/1.02 "Great Vibes",cursive;text-wrap:balance;max-width:14ch;margin-inline:auto;margin:clamp(18px,2.4vw,30px) 0 0;color:#fff}
+.hero .year{font:500 clamp(1.1rem,2.4vw,1.6rem)/1 Cinzel,serif;letter-spacing:.7em;padding-left:.7em;margin:14px 0 0;color:var(--ink)}
+.hero .date{font:500 clamp(.82rem,1.6vw,1rem)/1.6 Cinzel,serif;letter-spacing:.22em;color:var(--ink);margin:0}
+.hero .date span{white-space:nowrap}
+.hero .date em{font-style:normal;color:var(--red2);padding:0 .5em}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+.bridge{position:absolute;left:0;right:0;bottom:clamp(14px,2vw,26px);height:clamp(120px,17vw,210px);z-index:1;pointer-events:none}
+.bridge svg{width:100%;height:100%;display:block}
+.bridge path,.bridge line{fill:none;stroke:rgba(239,236,230,.28);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.bridge .main{stroke:rgba(239,236,230,.55);stroke-width:1.6}
+.bridge .deck{stroke:rgba(239,236,230,.6);stroke-width:2}
+.bridge .tower{stroke:rgba(239,236,230,.6);stroke-width:2.2}
+.bridge .water{stroke:rgba(200,16,46,.35)}
 
-/* ------------------------------------------------------------- pestañas */
-.tabs{position:sticky;top:0;z-index:5;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:12px;background:rgba(13,11,14,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.tabs button{padding:10px 16px;font-size:.86rem}
-.tabs button[aria-selected="false"]{background:transparent;box-shadow:none;border-color:var(--line)}
+/* carta + cuenta regresiva */
+.letter{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,6vw,90px);align-items:center}
+.letter h2{font:500 italic clamp(2.2rem,4.6vw,3.6rem)/1.08 "Cormorant Garamond",serif;margin:0;letter-spacing:-.01em}
+.letter p.body{font:500 italic clamp(1.15rem,2vw,1.4rem)/1.55 "Cormorant Garamond",serif;color:var(--ink);margin:22px 0 0;max-width:34em}
+.letter .sign{margin-top:26px;font:500 .74rem/1.6 Cinzel,serif;letter-spacing:.24em;color:var(--mute)}
+.count-panel{border:1px solid var(--line2);padding:34px 26px;text-align:center;background:linear-gradient(180deg,rgba(147,0,20,.12),transparent)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:6px}
+.count{border-left:1px solid var(--line);padding:6px 2px;font:700 .58rem/1.3 Montserrat,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
+.count:first-child{border-left:0}
+.num{display:block;font:500 clamp(2.3rem,4.4vw,3.3rem)/1.05 "Cormorant Garamond",serif;color:#fff;margin-bottom:6px;font-variant-numeric:lining-nums tabular-nums}
+.count-panel .when{font:500 .8rem/1.6 Cinzel,serif;letter-spacing:.2em;color:var(--ink);margin:22px 0 0;padding-top:20px;border-top:1px solid var(--line)}
+
+/* detalles */
+.details{background:var(--bg2);border-block:1px solid var(--line)}
+.head{text-align:center;margin-bottom:clamp(36px,5vw,56px)}
+.head h2{font:500 clamp(1.6rem,3.4vw,2.4rem)/1.15 Cinzel,serif;letter-spacing:.14em;margin:0}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line)}
+.col{padding:40px 26px 34px;text-align:center;border-left:1px solid var(--line);display:flex;flex-direction:column;align-items:center}
+.col:first-child{border-left:0}
+.ico{width:30px;height:30px;fill:none;stroke:var(--red2);stroke-width:1.2;margin-bottom:18px}
+.col h3{font:700 .66rem/1 Montserrat,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--mute);margin:0 0 14px}
+.col p{font:500 clamp(1.3rem,2.2vw,1.6rem)/1.3 "Cormorant Garamond",serif;margin:0 0 22px;color:#fff}
+.col p small{display:block;font-size:.8em;color:var(--mute);font-style:italic}
+.col .btn{margin-top:auto;padding:13px 20px;font-size:.64rem}
+
+/* confirmación */
+.rsvp{background:radial-gradient(ellipse at 50% 0%,rgba(147,0,20,.22),transparent 60%),var(--bg)}
+.tabs{display:flex;justify-content:center;border-bottom:1px solid var(--line);max-width:640px;margin:0 auto}
+.tabs button{border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:var(--mute);padding:16px 18px;font-size:.66rem;background:none}
+.tabs button[aria-selected="true"]{color:#fff;border-bottom-color:var(--red2);background:none}
 .tab[hidden]{display:none}
-.tab{min-height:460px;scroll-margin-top:64px}
-@media(max-width:560px){.tabs{flex-wrap:nowrap;gap:5px;padding:8px 6px}.tabs button{padding:9px 10px;font-size:.74rem;letter-spacing:0}}
-.card{border:1px solid var(--line);border-radius:22px;background:var(--panel);padding:26px;margin:22px auto;max-width:660px;box-shadow:0 10px 35px #0005;text-align:left}
-.card.center{text-align:center}
-label{display:block;margin-top:14px;font-weight:500}
-input{width:100%;padding:14px;margin:6px 0 2px;background:#f7f7f9;border:0;border-radius:10px;color:#1a1418}
-.msg{min-height:26px;color:var(--red-soft);font-weight:700;margin:12px 0 0}
-.msg.ok{color:#9fe3b0}
-.row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-.row button{padding:11px 18px;font-size:.88rem}
-.switch{display:flex;gap:6px;background:rgba(0,0,0,.35);padding:5px;border-radius:40px;margin:0 auto 6px;max-width:420px}
-.switch button{flex:1;padding:10px 8px;font-size:.85rem;box-shadow:none}
-.switch button[aria-pressed="false"]{background:transparent;border-color:transparent}
-.linkbox{display:flex;gap:8px;align-items:center;background:#0006;border:1px dashed var(--silver-2);border-radius:12px;padding:10px 12px;margin:8px 0;word-break:break-all;font-size:.86rem}
-.linkbox code{flex:1;color:#fff}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
-.stat{padding:14px 8px;border:1px solid var(--line);border-radius:14px;background:#0005;text-align:center}
-.stat strong{display:block;font-family:Cinzel,serif;font-size:1.7rem;color:#fff}
-.stat span{font-size:.78rem;color:var(--silver-2)}
-.guest{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 4px;border-bottom:1px solid var(--line)}
-.guest small{display:block;color:var(--silver-2)}
-.guest button{padding:7px 12px;font-size:.78rem;flex-shrink:0}
-.empty{padding:16px;border:1px dashed var(--silver-2);border-radius:12px;color:var(--silver-2)}
-.success{text-align:center;padding:30px 10px;animation:llegada 1.2s ease both}
-.success .big{font-family:Cinzel,serif;font-weight:900;font-size:clamp(1.9rem,6vw,3.4rem);color:#fff;text-shadow:0 0 22px rgba(200,16,46,.7);margin:12px 0}
-.success .sp{font-size:2.2rem;color:var(--red-soft)}
-.admin-student{padding:14px 4px;border-bottom:1px solid var(--line)}
-.admin-student p{margin:4px 0;color:var(--silver-2);font-size:.9rem}
-.admin-student ul{margin:8px 0;padding-left:20px}
-.admin-student li{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:3px 0}
-.admin-student li button{padding:4px 10px;font-size:.72rem}
-.admin-student .row{margin:8px 0}
-.admin-student .row button{padding:7px 12px;font-size:.76rem}
-.config-warning{background:#5c1620;border:1px solid var(--red-soft);color:#fff;padding:12px 16px;border-radius:12px;margin:14px auto;max-width:660px;font-size:.9rem}
-@media(max-width:520px){.stats{grid-template-columns:1fr 1fr 1fr}.stat strong{font-size:1.3rem}.card{padding:20px 16px}}
-footer{padding:36px 16px;text-align:center;color:var(--silver-2);font-size:.9rem;border-top:1px solid var(--line)}
-footer img{width:34px;vertical-align:middle;margin:0 6px}
-
-/* ------------------------------------------------- panel de apertura */
-#loading{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;background:rgba(13,11,14,.5);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);text-align:center;padding:24px}
-#loading.active{display:flex}
-#loading .sym{font-size:clamp(44px,9vw,66px);display:flex;gap:22px;justify-content:center}
-#loading .sym span{animation:grad 1.25s ease-in-out infinite alternate;filter:drop-shadow(0 0 14px rgba(200,16,46,.7))}
-#loading .sym span:nth-child(2){animation-delay:-.55s}
-#loading .t{font-family:Cinzel,serif;font-size:clamp(20px,5vw,30px);margin:18px 0 8px;color:#fff}
-@keyframes grad{from{transform:translateY(8px) scale(.94)}to{transform:translateY(-8px) scale(1.04)}}
-
-#musicToggle{position:fixed;right:16px;bottom:16px;z-index:99998;width:48px;height:48px;padding:0;border-radius:50%;display:grid;place-items:center;font-size:20px}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style>
-<style>
+.card{max-width:640px;margin:0 auto;border:1px solid var(--line);border-top:0;background:var(--panel);padding:clamp(26px,4vw,44px);position:relative}
+.card.boxed{border-top:1px solid var(--line);margin-top:22px}
+.card .lead{font:500 italic 1.3rem/1.45 "Cormorant Garamond",serif;text-align:center;margin:0 0 6px;color:var(--ink)}
+#inviter{font:500 italic 1.35rem/1.4 "Cormorant Garamond",serif;text-align:center;margin:0 0 8px}
+#inviter strong{font-style:normal;font-weight:500;color:#fff}
+form{margin:0}
+label{display:block;margin-top:22px;font:700 .64rem/1 Montserrat,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--mute)}
+input{display:block;width:100%;margin-top:10px;padding:12px 0;background:transparent;border:0;border-bottom:1px solid var(--line2);border-radius:0;color:#fff;font:500 1.15rem/1.3 "Cormorant Garamond",serif}
+input:focus{outline:none;border-bottom-color:var(--ink)}
+input::placeholder{color:rgba(239,236,230,.32);font-style:italic}
+.full{width:100%;margin-top:28px}
+.msg{min-height:22px;margin:14px 0 0;color:#ff9aa6;font-size:.9rem;text-align:center}
+.msg.ok{color:#a8dfb4}
+.note{font-size:.82rem;color:var(--mute);text-align:center;margin:14px 0 0}
+.switch{display:flex;gap:0;margin:4px 0 6px;border:1px solid var(--line)}
+.switch button{flex:1;border:0;padding:14px 8px;font-size:.62rem;color:var(--mute)}
+.switch button[aria-pressed="true"]{background:rgba(239,236,230,.07);color:#fff}
+.success{text-align:center}
+.success h3{font:500 italic clamp(1.9rem,4.4vw,2.6rem)/1.1 "Cormorant Garamond",serif;margin:0;color:#fff}
+.success p{color:var(--ink)}
+.pass{margin:22px auto 8px;min-height:120px;display:grid;place-items:center}
+.pass img{width:min(100%,400px);height:auto;display:block;border:1px solid var(--line2);box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.pass .wait{color:var(--mute);font-size:.9rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.row.center{justify-content:center}
+.row button,.row .btn{padding:13px 18px;font-size:.62rem}
+h4{font:500 .82rem/1.3 Cinzel,serif;letter-spacing:.2em;margin:30px 0 12px;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:10px}
+#pName{font:500 italic 1.9rem/1.15 "Cormorant Garamond",serif;margin:0;color:#fff;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);margin-top:22px}
+.stat{text-align:center;padding:16px 6px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat strong{display:block;font:500 2rem/1.1 "Cormorant Garamond",serif;color:#fff}
+.stat span{font:700 .56rem/1.3 Montserrat,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.linkbox{border:1px dashed var(--line2);padding:12px 14px;font-size:.82rem;word-break:break-all;color:#fff}
+.guest{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.guest strong{font:500 1.15rem/1.3 "Cormorant Garamond",serif}
+.guest small{display:block;color:var(--mute);font-size:.76rem}
+.guest button{padding:9px 12px;font-size:.58rem;flex-shrink:0}
+.empty{border:1px dashed var(--line2);padding:18px;text-align:center;color:var(--mute);font-style:italic;font-family:"Cormorant Garamond",serif;font-size:1.1rem}
+.admin-student{padding:16px 0;border-bottom:1px solid var(--line)}
+.admin-student>strong{font:500 1.25rem/1.3 "Cormorant Garamond",serif;color:#fff}
+.admin-student p{margin:4px 0;color:var(--mute);font-size:.82rem}
+.admin-student ul{list-style:none;margin:8px 0;padding:0}
+.admin-student li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 0;border-top:1px solid rgba(239,236,230,.06)}
+.admin-student li button{padding:7px 10px;font-size:.56rem}
+.admin-student .row button{padding:9px 12px;font-size:.56rem}
 .inline{display:inline-flex;gap:6px;align-items:center}
-.inline input{width:96px;margin:0;padding:8px 10px;font-size:16px}
-header .btn{font-size:1rem}
-#demoPick .row button{padding:9px 14px;font-size:.82rem}
-.pass{margin:18px auto 8px;min-height:120px;display:grid;place-items:center}
-.pass img{width:min(100%,420px);height:auto;display:block;border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.65)}
-.pass .wait{color:var(--silver-2);font-size:.9rem}
+.inline input{width:90px;margin:0;padding:6px 0;font-size:1rem}
+#demoPick .row button{padding:10px 14px;font-size:.6rem}
+.config-warning{max-width:640px;margin:0 auto 16px;border:1px solid var(--red2);padding:12px 16px;font-size:.85rem;text-align:center}
 
+/* pie */
+footer{border-top:1px solid var(--line);padding:48px var(--gut) 40px;text-align:center;background:var(--bg2)}
+footer .logos{display:flex;justify-content:center;align-items:center;gap:22px;margin-bottom:18px}
+footer .logos img:first-child{width:46px}
+footer .logos img:last-child{width:72px}
+footer p{margin:6px 0;color:var(--mute);font-size:.82rem}
+footer .caps{font-size:.74rem;color:var(--ink)}
+footer button{border:0;padding:6px;font-size:.6rem;color:var(--mute);margin-top:14px}
+
+/* apertura */
+#loading{position:fixed;inset:0;z-index:99;display:none;place-items:center;background:rgba(11,7,8,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);text-align:center}
+#loading.active{display:grid}
+#loading img{width:120px;animation:pulse 1.2s ease-in-out infinite alternate}
+#loading p{font:500 .8rem/1 Cinzel,serif;letter-spacing:.34em;margin-top:22px}
+@keyframes pulse{from{opacity:.55;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero>*{animation:rise .9s ease-out both}
+.hero>:nth-child(2){animation-delay:.12s}.hero>:nth-child(3){animation-delay:.22s}.hero>:nth-child(4){animation-delay:.32s}.hero>:nth-child(5){animation-delay:.42s}.hero>:nth-child(6){animation-delay:.52s}.hero>:nth-child(7){animation-delay:.62s}
+.bridge .draw{stroke-dasharray:1600;stroke-dashoffset:1600;animation:draw 2.6s .3s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+#musicToggle{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;width:46px;height:46px;padding:0;border-radius:50%;background:rgba(11,7,8,.85);font-size:1rem;letter-spacing:0}
+
+@media(max-width:860px){.letter{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.col{border-left:0;border-top:1px solid var(--line)}.col:first-child{border-top:0}.nav ul li.hide-m{display:none}}
+@media(max-width:600px){.col{padding:28px 18px 26px}.ico{margin-bottom:10px}.col p{margin-bottom:16px}.hero .date em{display:none}.hero .date span{display:block}.nav{padding-top:30px}.brand span{display:none}.nav ul{gap:14px}.hero .actions{flex-direction:column;width:100%;max-width:300px}.hero .actions .btn{width:100%}.stats .stat strong{font-size:1.6rem}.tabs button{padding:14px 10px;font-size:.58rem;letter-spacing:.16em}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.bridge .draw{stroke-dashoffset:0}}
 /* ---------- sobre de entrada ---------- */
 #sobre{touch-action:none;overscroll-behavior:contain}
 #sobre{position:fixed;inset:0;z-index:99990;display:grid;place-items:center;overflow:hidden;background:#0a0507;transition:opacity .9s ease,visibility .9s}
@@ -272,7 +301,7 @@ header .btn{font-size:1rem}
 #sobre.opening .env-flap{transform:rotateX(180deg);transition-delay:.3s}
 #sobre.slide .envelope{transform:translateY(146%);pointer-events:none}
 @media (prefers-reduced-motion:reduce){.env-foot .hint,.seal:after,#sobre.ready .card-go{animation:none}.envelope,.env-flap,.ribbon,.bow g,.card-text>*{transition-duration:.01s !important;transition-delay:0s !important}}
-.admin-login{max-width:360px;margin:0 auto;text-align:center}.admin-login button{width:100%;margin-top:10px}
+.admin-login{max-width:360px;margin:0 auto;text-align:center}.admin-login input{width:100%}.admin-login button{width:100%;margin-top:10px}
 </style>
 </head>
 <body>
@@ -378,138 +407,157 @@ header .btn{font-size:1rem}
   </div>
 </div>
 <button id="musicToggle" type="button" aria-label="Activar música de fondo" title="Activar música de fondo">♫</button>
+<div id="loading" role="status" aria-live="polite"><div><img src="img/logo-ingenieria-civil.webp" alt=""><p>Ceremonia 2026</p></div></div>
 
-<div id="loading" role="status" aria-live="polite"><div><div class="sym"><span>👷</span><span>🎓</span></div><div class="t">Estamos abriendo tu invitación…</div><div>Un momento especial está por comenzar.</div></div></div>
-
-<header>
-  <div class="float f1">👷‍♀️</div><div class="float f2">🎓</div><div class="float f3">👷‍♂️</div><div class="float f4">✨</div>
-  <div class="content">
-    <div class="uni"><img src="img/logo-unheval.webp" alt="Escudo de la UNHEVAL"><span>Universidad Nacional<br>Hermilio Valdizán</span></div>
-    <div class="logo-wrap"><img class="logo-main" src="img/logo-ingenieria-civil.webp" alt="Logo de Ingeniería Civil UNHEVAL"></div>
-    <p class="career">INGENIERÍA CIVIL</p>
-    <p class="script">Ceremonia</p>
+<header class="cover">
+  <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <nav class="nav" aria-label="Secciones">
+    <a class="brand" href="#invitacion"><img src="img/logo-unheval.webp" alt="Escudo de la UNHEVAL"><span><b>UNHEVAL</b>Ingeniería Civil</span></a>
+    <ul>
+      <li class="hide-m"><a href="#invitacion">Invitación</a></li>
+      <li class="hide-m"><a href="#detalles">Detalles</a></li>
+      <li class="hide-m"><button type="button" data-tab="alu">Egresados</button></li>
+      <li><button type="button" class="btn cta" data-tab="inv">Confirmar</button></li>
+    </ul>
+  </nav>
+  <div class="hero">
+    <img class="logo" src="img/logo-ingenieria-civil.webp" alt="Logo de Ingeniería Civil UNHEVAL">
+    <p class="career">Ingeniería Civil</p>
+    <p class="script">Ceremonia de Graduación</p>
     <p class="year">2026</p>
-    <p class="subtitle">Una celebración para recordar</p>
-    <p class="when"><b>Martes 22 de diciembre</b> · 9:15 a. m. · Huánuco</p>
-    <button type="button" class="btn" id="openBtn">VER INVITACIÓN ✦</button>
+    <div class="orn" aria-hidden="true"><span></span><i></i><span></span></div>
+    <p class="date"><span>Martes 22 de diciembre</span><em>·</em><span>9:15 a.&nbsp;m.</span><em>·</em><span>Huánuco</span></p>
+    <div class="actions"><button type="button" class="btn solid" data-tab="inv">Confirmar asistencia</button><button type="button" class="btn" id="openBtn">Ver invitación</button></div>
   </div>
+  <div class="bridge" aria-hidden="true"><svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice"><line x1="11.5" y1="149.9" x2="11.5" y2="168"/><line x1="22.8" y1="149.7" x2="22.8" y2="168"/><line x1="34.1" y1="149.3" x2="34.1" y2="168"/><line x1="45.2" y1="148.8" x2="45.2" y2="168"/><line x1="56.2" y1="148.1" x2="56.2" y2="168"/><line x1="67.2" y1="147.3" x2="67.2" y2="168"/><line x1="78.0" y1="146.3" x2="78.0" y2="168"/><line x1="88.8" y1="145.2" x2="88.8" y2="168"/><line x1="99.5" y1="143.9" x2="99.5" y2="168"/><line x1="110.0" y1="142.5" x2="110.0" y2="168"/><line x1="120.4" y1="140.9" x2="120.4" y2="168"/><line x1="130.8" y1="139.2" x2="130.8" y2="168"/><line x1="141.1" y1="137.3" x2="141.1" y2="168"/><line x1="151.2" y1="135.3" x2="151.2" y2="168"/><line x1="161.2" y1="133.1" x2="161.2" y2="168"/><line x1="171.2" y1="130.8" x2="171.2" y2="168"/><line x1="181.0" y1="128.3" x2="181.0" y2="168"/><line x1="190.8" y1="125.7" x2="190.8" y2="168"/><line x1="200.4" y1="122.9" x2="200.4" y2="168"/><line x1="210.0" y1="120.0" x2="210.0" y2="168"/><line x1="219.4" y1="116.9" x2="219.4" y2="168"/><line x1="228.8" y1="113.7" x2="228.8" y2="168"/><line x1="238.0" y1="110.3" x2="238.0" y2="168"/><line x1="247.2" y1="106.8" x2="247.2" y2="168"/><line x1="256.2" y1="103.1" x2="256.2" y2="168"/><line x1="265.2" y1="99.3" x2="265.2" y2="168"/><line x1="274.1" y1="95.3" x2="274.1" y2="168"/><line x1="282.8" y1="91.2" x2="282.8" y2="168"/><line x1="291.4" y1="86.9" x2="291.4" y2="168"/><line x1="300.0" y1="82.5" x2="300.0" y2="168"/><line x1="308.5" y1="77.9" x2="308.5" y2="168"/><line x1="316.8" y1="73.2" x2="316.8" y2="168"/><line x1="325.1" y1="68.3" x2="325.1" y2="168"/><line x1="333.2" y1="63.3" x2="333.2" y2="168"/><line x1="341.2" y1="58.1" x2="341.2" y2="168"/><line x1="349.2" y1="52.8" x2="349.2" y2="168"/><line x1="357.1" y1="47.3" x2="357.1" y2="168"/><line x1="364.8" y1="41.7" x2="364.8" y2="168"/><line x1="372.4" y1="35.9" x2="372.4" y2="168"/><line x1="391.0" y1="43.2" x2="391.0" y2="168"/><line x1="402.0" y1="55.7" x2="402.0" y2="168"/><line x1="413.0" y1="67.5" x2="413.0" y2="168"/><line x1="424.0" y1="78.6" x2="424.0" y2="168"/><line x1="435.0" y1="89.1" x2="435.0" y2="168"/><line x1="446.0" y1="98.8" x2="446.0" y2="168"/><line x1="457.0" y1="108.0" x2="457.0" y2="168"/><line x1="468.0" y1="116.4" x2="468.0" y2="168"/><line x1="479.0" y1="124.2" x2="479.0" y2="168"/><line x1="490.0" y1="131.2" x2="490.0" y2="168"/><line x1="501.0" y1="137.7" x2="501.0" y2="168"/><line x1="512.0" y1="143.4" x2="512.0" y2="168"/><line x1="523.0" y1="148.5" x2="523.0" y2="168"/><line x1="534.0" y1="152.9" x2="534.0" y2="168"/><line x1="545.0" y1="156.6" x2="545.0" y2="168"/><line x1="556.0" y1="159.6" x2="556.0" y2="168"/><line x1="567.0" y1="162.0" x2="567.0" y2="168"/><line x1="578.0" y1="163.7" x2="578.0" y2="168"/><line x1="622.0" y1="163.6" x2="622.0" y2="168"/><line x1="633.0" y1="162.0" x2="633.0" y2="168"/><line x1="644.0" y1="159.6" x2="644.0" y2="168"/><line x1="655.0" y1="156.6" x2="655.0" y2="168"/><line x1="666.0" y1="152.9" x2="666.0" y2="168"/><line x1="677.0" y1="148.5" x2="677.0" y2="168"/><line x1="688.0" y1="143.4" x2="688.0" y2="168"/><line x1="699.0" y1="137.7" x2="699.0" y2="168"/><line x1="710.0" y1="131.2" x2="710.0" y2="168"/><line x1="721.0" y1="124.2" x2="721.0" y2="168"/><line x1="732.0" y1="116.4" x2="732.0" y2="168"/><line x1="743.0" y1="108.0" x2="743.0" y2="168"/><line x1="754.0" y1="98.8" x2="754.0" y2="168"/><line x1="765.0" y1="89.1" x2="765.0" y2="168"/><line x1="776.0" y1="78.6" x2="776.0" y2="168"/><line x1="787.0" y1="67.5" x2="787.0" y2="168"/><line x1="798.0" y1="55.7" x2="798.0" y2="168"/><line x1="809.0" y1="43.2" x2="809.0" y2="168"/><line x1="827.5" y1="35.9" x2="827.5" y2="168"/><line x1="835.2" y1="41.7" x2="835.2" y2="168"/><line x1="843.0" y1="47.3" x2="843.0" y2="168"/><line x1="850.8" y1="52.8" x2="850.8" y2="168"/><line x1="858.8" y1="58.1" x2="858.8" y2="168"/><line x1="866.8" y1="63.3" x2="866.8" y2="168"/><line x1="874.9" y1="68.3" x2="874.9" y2="168"/><line x1="883.2" y1="73.2" x2="883.2" y2="168"/><line x1="891.6" y1="77.9" x2="891.6" y2="168"/><line x1="900.0" y1="82.5" x2="900.0" y2="168"/><line x1="908.5" y1="86.9" x2="908.5" y2="168"/><line x1="917.2" y1="91.2" x2="917.2" y2="168"/><line x1="926.0" y1="95.3" x2="926.0" y2="168"/><line x1="934.8" y1="99.3" x2="934.8" y2="168"/><line x1="943.8" y1="103.1" x2="943.8" y2="168"/><line x1="952.8" y1="106.8" x2="952.8" y2="168"/><line x1="961.9" y1="110.3" x2="961.9" y2="168"/><line x1="971.2" y1="113.7" x2="971.2" y2="168"/><line x1="980.5" y1="116.9" x2="980.5" y2="168"/><line x1="990.0" y1="120.0" x2="990.0" y2="168"/><line x1="999.5" y1="122.9" x2="999.5" y2="168"/><line x1="1009.2" y1="125.7" x2="1009.2" y2="168"/><line x1="1019.0" y1="128.3" x2="1019.0" y2="168"/><line x1="1028.8" y1="130.8" x2="1028.8" y2="168"/><line x1="1038.8" y1="133.1" x2="1038.8" y2="168"/><line x1="1048.8" y1="135.3" x2="1048.8" y2="168"/><line x1="1059.0" y1="137.3" x2="1059.0" y2="168"/><line x1="1069.2" y1="139.2" x2="1069.2" y2="168"/><line x1="1079.5" y1="140.9" x2="1079.5" y2="168"/><line x1="1090.0" y1="142.5" x2="1090.0" y2="168"/><line x1="1100.6" y1="143.9" x2="1100.6" y2="168"/><line x1="1111.2" y1="145.2" x2="1111.2" y2="168"/><line x1="1121.9" y1="146.3" x2="1121.9" y2="168"/><line x1="1132.8" y1="147.3" x2="1132.8" y2="168"/><line x1="1143.8" y1="148.1" x2="1143.8" y2="168"/><line x1="1154.8" y1="148.8" x2="1154.8" y2="168"/><line x1="1165.9" y1="149.3" x2="1165.9" y2="168"/><line x1="1177.2" y1="149.7" x2="1177.2" y2="168"/><line x1="1188.5" y1="149.9" x2="1188.5" y2="168"/><path class="main draw" d="M0 150 Q230 150 380 30"/><path class="main draw" d="M380 30 Q600 300 820 30"/><path class="main draw" d="M820 30 Q970 150 1200 150"/><path class="tower" d="M371 200 V24 M389 200 V24 M371 24 H389 M371 60 H389 M371 110 H389 M371 168 H389"/><path class="tower" d="M811 200 V24 M829 200 V24 M811 24 H829 M811 60 H829 M811 110 H829 M811 168 H829"/><path class="deck draw" d="M0 168 H1200 M0 176 H1200"/><path class="water" d="M80 206 H360 M460 212 H760 M840 206 H1120"/></svg></div>
 </header>
 
-<section id="invitacion">
-  <p class="eyebrow">UNA CELEBRACIÓN INOLVIDABLE</p>
-  <h2 class="invitation-heading">✦ ¡Estás invitado! ✦</h2>
-  <p>Acompáñanos en nuestra Ceremonia 2026 de Ingeniería Civil.</p>
-  <h2>Cuenta regresiva</h2>
-  <div class="grid">
-    <div class="count"><span class="num" id="days">--</span>Días</div>
-    <div class="count"><span class="num" id="hours">--</span>Horas</div>
-    <div class="count"><span class="num" id="minutes">--</span>Minutos</div>
-    <div class="count"><span class="num" id="seconds">--</span>Segundos</div>
-  </div>
-  <div class="event-details">
-    <div class="event-box"><strong>📅 FECHA</strong>Martes 22 de diciembre de 2026</div>
-    <div class="event-box"><strong>🕘 HORA</strong>9:15 a. m.</div>
-    <div class="event-box"><strong>📍 UBICACIÓN</strong>Teatrín de la UNHEVAL, Huánuco</div>
-  </div>
-  <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Teatr%C3%ADn%20UNHEVAL%20Hu%C3%A1nuco" target="_blank" rel="noopener">📍 CÓMO LLEGAR — GOOGLE MAPS</a>
-  <p class="note">El enlace busca el teatrín en Google Maps; verifica el punto exacto antes de asistir.</p>
-</section>
-
-<nav class="tabs" aria-label="Accesos de la ceremonia">
-  <button type="button" data-tab="inv">💌 Invitados</button>
-  <button type="button" data-tab="alu">🎓 Alumno</button>
-  <button type="button" data-tab="adm">🔒 Administrador</button>
-</nav>
-<div id="dbWarning" class="config-warning" hidden>El registro se activará en unos minutos. Vuelve a abrir este enlace más tarde.</div>
-
-<section class="tab" id="inv">
-  <p class="eyebrow">REGISTRO DE INVITADOS</p>
-  <h2>Confirma tu asistencia</h2>
-  <p>Solo escribe tu nombre completo. ¡No necesitas crear una cuenta!</p>
-  <div class="card center">
-    <div id="guestForm">
-      <p id="inviter">Para registrarte, abre el enlace que te envió el alumno que te invita.</p>
-      <div id="demoPick" hidden>
-        <p class="note">Vista previa: elige un alumno para simular su enlace de invitación.</p>
-        <div class="row" id="demoList" style="justify-content:center"></div>
+<section class="band" id="invitacion">
+  <div class="wrap letter">
+    <div>
+      <p class="kicker">La invitación</p>
+      <h2>Será un honor contar con su presencia</h2>
+      <p class="body">Los egresados de Ingeniería Civil de la Universidad Nacional Hermilio Valdizán tienen el agrado de invitarle a su Ceremonia 2026, un día que celebra años de esfuerzo, estudio y vocación por construir.</p>
+      <p class="sign">Ingeniería Civil · UNHEVAL · Promoción 2026</p>
+    </div>
+    <div class="count-panel">
+      <p class="kicker">Faltan</p>
+      <div class="grid">
+        <div class="count"><span class="num" id="days">--</span>Días</div>
+        <div class="count"><span class="num" id="hours">--</span>Horas</div>
+        <div class="count"><span class="num" id="minutes">--</span>Minutos</div>
+        <div class="count"><span class="num" id="seconds">--</span>Segundos</div>
       </div>
-      <form id="guestF">
-        <label style="text-align:left">Tu nombre completo<input id="guestName" maxlength="120" autocomplete="name" placeholder="Ejemplo: María López"></label>
-        <button id="guestBtn" type="submit" style="margin-top:14px" disabled>CONFIRMAR MI ASISTENCIA</button>
-      </form>
-      <p class="msg" id="guestMsg" role="status"></p>
-      <p class="note" id="guestQuota">Ingreso gratuito</p>
-    </div>
-    <div id="guestDone" class="success" hidden>
-      <div class="sp">✦ ✧ ✦</div>
-      <div class="big">¡GRACIAS, TE ESPERAMOS!</div>
-      <p id="guestDoneText">Tu asistencia quedó registrada.</p>
-      <div class="pass" id="pass"><span class="wait">Preparando tu invitación…</span></div>
-      <div class="row" style="justify-content:center"><button type="button" id="passSave" disabled>Descargar mi invitación</button></div>
-      <p class="note" id="passNote">Guárdala en tu celular y compártela si deseas.</p>
-      <button type="button" class="secondary" id="guestAgain" style="margin-top:16px">Registrar a otra persona</button>
+      <p class="when">22 · 12 · 2026 — 9:15 a. m.</p>
     </div>
   </div>
 </section>
 
-<section class="tab" id="alu" hidden>
-  <p class="eyebrow">ACCESO PARA ESTUDIANTES</p>
-  <h2>Mi enlace de invitación</h2>
-  <div id="studentAuth">
-    <p>Crea tu enlace, compártelo con tu familia y mira aquí quiénes se registraron.</p>
-    <div class="switch" role="group" aria-label="Opciones de acceso">
-      <button type="button" id="swNew" aria-pressed="true">Crear mi enlace</button>
-      <button type="button" id="swLogin" aria-pressed="false">Ya tengo mi enlace</button>
+<section class="band details" id="detalles">
+  <div class="wrap">
+    <div class="head"><p class="kicker">Detalles del evento</p><h2>Le esperamos</h2></div>
+    <div class="cols">
+      <div class="col"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg><h3>Fecha</h3><p>Martes 22 de diciembre<small>de 2026</small></p><button type="button" class="btn" id="calBtn">Agregar al calendario</button></div>
+      <div class="col"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.2 2"/></svg><h3>Hora</h3><p>9:15 a. m.<small>hora de Perú</small></p></div>
+      <div class="col"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><h3>Lugar</h3><p>Teatrín de la UNHEVAL<small>Huánuco</small></p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Teatr%C3%ADn%20UNHEVAL%20Hu%C3%A1nuco" target="_blank" rel="noopener">Cómo llegar</a></div>
     </div>
-    <form class="card" id="newForm">
-      <label>Nombre completo<input id="sName" maxlength="120" autocomplete="name" placeholder="Ejemplo: Juan Pérez Rojas"></label>
-      <label>Crea un PIN de 6 dígitos<input id="sPin" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password" placeholder="Lo usarás para volver a entrar"></label>
-      <label>Repite tu PIN<input id="sPin2" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"></label>
-      <button type="submit" id="sCreate" style="margin-top:16px">GENERAR MI ENLACE</button>
-      <p class="msg" id="sMsg" role="status"></p>
-      <p class="note">Recuerda tu nombre tal como lo escribiste y tu PIN: con ellos entras a tu panel desde cualquier celular.</p>
-    </form>
-    <form class="card" id="loginForm" hidden>
-      <label>Nombre completo<input id="lName" maxlength="120" autocomplete="name" placeholder="Tal como lo registraste"></label>
-      <label>PIN de 6 dígitos<input id="lPin" type="password" inputmode="numeric" maxlength="6" autocomplete="current-password"></label>
-      <button type="submit" id="lBtn" style="margin-top:16px">ENTRAR A MI PANEL</button>
-      <p class="msg" id="lMsg" role="status"></p>
-      <p class="note">¿Olvidaste tu PIN? Pide al organizador que lo restablezca.</p>
-    </form>
-  </div>
-  <div class="card" id="studentPanel" hidden>
-    <h3 id="pName"></h3>
-    <div class="stats" id="pStats"></div>
-    <h3>📨 Tu enlace para invitados</h3>
-    <p class="note">Envía este enlace a tus familiares. Cada uno solo escribe su nombre para registrarse.</p>
-    <div class="linkbox"><code id="pLink"></code></div>
-    <div class="row">
-      <button type="button" id="pCopy">Copiar enlace</button>
-      <a class="btn" id="pWhats" target="_blank" rel="noopener" href="#">Enviar por WhatsApp</a>
-      <button type="button" class="secondary" id="pTry">Probar mi enlace</button>
-    </div>
-    <h3>👥 Mis invitados</h3>
-    <div id="pGuests"></div>
-    <div class="row"><button type="button" class="secondary" id="pLogout">Cerrar panel</button></div>
-    <p class="note">Tu PIN es solo para ti; no lo compartas con tus invitados. Si eliminas un invitado se libera un cupo.</p>
+    <p class="note" id="calNote"></p>
   </div>
 </section>
 
-<section class="tab" id="adm" hidden>
-  <p class="eyebrow">ACCESO EXCLUSIVO DEL ORGANIZADOR</p>
-  <h2>Administración</h2>
-  <div class="card center" id="adminLocked"><p>Escribe la clave de administrador.</p></div>
-  <div class="card" id="adminPanel" hidden>
-    <div class="stats" id="aStats"></div>
-    <div class="row"><button type="button" id="aExport">Exportar CSV para Excel</button></div>
-    <p class="msg" id="aMsg" role="status"></p>
-    <label>Buscar alumno o invitado<input id="aFilter" placeholder="Escribe un nombre"></label>
-    <div id="aList" style="max-height:640px;overflow:auto;margin-top:10px"></div>
+<section class="band rsvp" id="confirmar">
+  <div class="wrap">
+    <div class="head"><p class="kicker">R.S.V.P.</p><h2>Confirmación de asistencia</h2><div class="orn" aria-hidden="true"><span></span><i></i><span></span></div></div>
+    <div id="dbWarning" class="config-warning" hidden>El registro se activará en unos minutos. Vuelva a abrir este enlace más tarde.</div>
+    <div class="tabs" role="tablist" aria-label="Acceso">
+      <button type="button" data-tab="inv">Invitados</button>
+      <button type="button" data-tab="alu">Egresados</button>
+      <button type="button" data-tab="adm">Organización</button>
+    </div>
+
+    <div class="tab" id="inv">
+      <div class="card">
+        <div id="guestForm">
+          <p id="inviter">Para registrarse, abra el enlace que le envió el egresado que le invita.</p>
+          <div id="demoPick" hidden><p class="note">Vista previa: elija un egresado para simular su enlace.</p><div class="row center" id="demoList"></div></div>
+          <form id="guestF">
+            <label>Nombre completo<input id="guestName" maxlength="120" autocomplete="name" placeholder="Escriba su nombre y apellidos"></label>
+            <button id="guestBtn" type="submit" class="solid full" disabled>Confirmar asistencia</button>
+          </form>
+          <p class="msg" id="guestMsg" role="status"></p>
+          <p class="note" id="guestQuota">Ingreso gratuito</p>
+        </div>
+        <div id="guestDone" class="success" hidden>
+          <div class="orn" aria-hidden="true"><span></span><i></i><span></span></div>
+          <h3>Gracias por confirmar</h3>
+          <p id="guestDoneText">Su asistencia ha sido registrada.</p>
+          <div class="pass" id="pass"><span class="wait">Preparando su invitación…</span></div>
+          <div class="row center"><button type="button" class="solid" id="passSave" disabled>Descargar invitación</button><button type="button" id="guestAgain">Registrar a otra persona</button></div>
+          <p class="note" id="passNote">Guárdela en su celular y compártala si lo desea.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab" id="alu" hidden>
+      <div class="card" id="studentAuth">
+        <p class="lead">Cree su enlace, compártalo con su familia y vea aquí quiénes confirmaron.</p>
+        <div class="switch" role="group" aria-label="Opciones de acceso" style="margin-top:22px">
+          <button type="button" id="swNew" aria-pressed="true">Crear mi enlace</button>
+          <button type="button" id="swLogin" aria-pressed="false">Ya tengo mi enlace</button>
+        </div>
+        <form id="newForm">
+          <label>Nombre completo<input id="sName" maxlength="120" autocomplete="name" placeholder="Ejemplo: Juan Pérez Rojas"></label>
+          <label>PIN de 6 dígitos<input id="sPin" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password" placeholder="Lo usará para volver a entrar"></label>
+          <label>Repita su PIN<input id="sPin2" type="password" inputmode="numeric" maxlength="6" autocomplete="new-password"></label>
+          <button type="submit" id="sCreate" class="solid full">Generar mi enlace</button>
+          <p class="msg" id="sMsg" role="status"></p>
+          <p class="note">Recuerde su nombre tal como lo escribió y su PIN: con ellos entra a su panel desde cualquier celular.</p>
+        </form>
+        <form id="loginForm" hidden>
+          <label>Nombre completo<input id="lName" maxlength="120" autocomplete="name" placeholder="Tal como lo registró"></label>
+          <label>PIN de 6 dígitos<input id="lPin" type="password" inputmode="numeric" maxlength="6" autocomplete="current-password"></label>
+          <button type="submit" id="lBtn" class="solid full">Entrar a mi panel</button>
+          <p class="msg" id="lMsg" role="status"></p>
+          <p class="note">¿Olvidó su PIN? Solicite al organizador que lo restablezca.</p>
+        </form>
+      </div>
+      <div class="card" id="studentPanel" hidden>
+        <h3 id="pName"></h3>
+        <div class="stats" id="pStats"></div>
+        <h4>Su enlace para invitados</h4>
+        <div class="linkbox"><code id="pLink"></code></div>
+        <div class="row">
+          <button type="button" class="solid" id="pCopy">Copiar enlace</button>
+          <a class="btn" id="pWhats" target="_blank" rel="noopener" href="#">Enviar por WhatsApp</a>
+          <button type="button" id="pTry">Probar mi enlace</button>
+        </div>
+        <h4>Mis invitados</h4>
+        <div id="pGuests"></div>
+        <div class="row"><button type="button" id="pLogout">Cerrar panel</button></div>
+        <p class="note">Su PIN es personal. Si elimina un invitado, se libera un cupo.</p>
+      </div>
+    </div>
+
+    <div class="tab" id="adm" hidden>
+      <div class="card" id="adminLocked"><p class="lead">Escriba la clave de administrador.</p></div>
+      <div class="card" id="adminPanel" hidden>
+        <div class="stats" id="aStats"></div>
+        <div class="row"><button type="button" class="solid" id="aExport">Exportar a Excel (CSV)</button></div>
+        <p class="msg" id="aMsg" role="status"></p>
+        <label>Buscar egresado o invitado<input id="aFilter" placeholder="Escriba un nombre"></label>
+        <div id="aList" style="max-height:640px;overflow:auto;margin-top:10px"></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<footer><img src="img/logo-unheval.webp" alt=""> CEREMONIA 2026 · Ingeniería Civil · UNHEVAL <img src="img/logo-ingenieria-civil.webp" alt=""></footer>
-
+<footer>
+  <div class="logos"><img src="img/logo-unheval.webp" alt="Escudo de la UNHEVAL"><img src="img/logo-ingenieria-civil.webp" alt="Logo de Ingeniería Civil"></div>
+  <p class="caps">Ceremonia 2026 · Ingeniería Civil</p>
+  <p>Universidad Nacional Hermilio Valdizán · Huánuco</p>
+  <p>Martes 22 de diciembre de 2026 · 9:15 a. m. · Teatrín de la UNHEVAL</p>
+  <button type="button" data-tab="adm">Acceso del organizador</button>
+</footer>
 <script src="config.js"></script>
 <script src="api.js"></script>
 <script>
@@ -537,9 +585,9 @@ const MAX = 20;
 function showTab(id, scroll = true){
   document.querySelectorAll('.tab').forEach(s => s.hidden = s.id !== id);
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === id)));
-  if (scroll) goTo($(id), true);
+  if (scroll) $('confirmar').scrollIntoView({behavior:'smooth', block:'start'});
 }
-document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => showTab(b.dataset.tab));
 
 /* ---------- datos ---------- */
 async function guestsOf(code){
@@ -559,12 +607,11 @@ async function loadInvite(token){
   if (!db){ $('inviter').textContent = 'Esta vista no puede guardar registros.'; return; }
   const s = await studentByToken(token).catch(() => studentByToken(token)).catch(() => null);
   if (s) setSobreInviter(s.full_name);
-  if (!s){ $('inviter').textContent = 'No pudimos validar esta invitación. Pide al alumno un enlace actualizado.'; return; }
+  if (!s){ $('inviter').textContent = 'No pudimos validar esta invitación. Solicite al egresado un enlace actualizado.'; return; }
   const n = (await guestsOf(s.code)).length, max = s.max_guests ?? MAX;
   currentInvite = s;
   store.set('ic26_inv_' + token, s.full_name);
   $('inviter').innerHTML = 'Invitación de: <strong>' + esc(s.full_name) + '</strong>';
-  setSobreInviter(s.full_name);
   $('guestQuota').textContent = 'Cupos disponibles: ' + Math.max(0, max - n) + ' · Ingreso gratuito';
   $('guestBtn').disabled = n >= max;
   if (n >= max) $('guestMsg').textContent = 'Esta invitación ya completó todos sus cupos.';
@@ -573,7 +620,7 @@ $('guestF').onsubmit = async e => {
   e.preventDefault();
   const s = currentInvite, name = clean($('guestName').value);
   if (!s) return;
-  if (name.length < 3) return $('guestMsg').textContent = 'Escribe tu nombre completo.';
+  if (name.length < 3) return $('guestMsg').textContent = 'Escriba su nombre completo.';
   $('guestBtn').disabled = true; $('guestMsg').textContent = 'Registrando…';
   try {
     const list = await guestsOf(s.code);
@@ -582,9 +629,9 @@ $('guestF').onsubmit = async e => {
     if ((await ref.get()).exists) throw new Error('Ese nombre ya está registrado en esta invitación.');
     await ref.set({student: s.code, full_name: name, created_at: new Date().toISOString()});
     renderPass({guest: name, student: s.full_name, n: list.length + 1});
-    $('guestDoneText').textContent = name + ', tu asistencia quedó registrada en la invitación de ' + s.full_name + '.';
+    $('guestDoneText').textContent = name + ', su asistencia ha sido registrada. Invitación de ' + s.full_name + '.';
     $('guestForm').hidden = true; $('guestDone').hidden = false; $('guestName').value = ''; $('guestMsg').textContent = '';
-  } catch (err) { $('guestMsg').textContent = err.message || 'No se pudo registrar. Inténtalo de nuevo.'; }
+  } catch (err) { $('guestMsg').textContent = err.message || 'No se pudo registrar. Inténtelo de nuevo.'; }
   $('guestBtn').disabled = false;
 };
 $('guestAgain').onclick = () => { $('guestDone').hidden = true; $('guestForm').hidden = false; if (currentInvite) loadInvite(currentInvite.invite_token); };
@@ -611,14 +658,14 @@ $('newForm').onsubmit = async e => {
   e.preventDefault();
   const m = $('sMsg'), name = clean($('sName').value), code = slug(name), pin = $('sPin').value;
   if (!db) return m.textContent = 'Esta vista no puede guardar datos.';
-  if (name.length < 3) return m.textContent = 'Escribe tu nombre completo.';
-  if (code.length < 3) return m.textContent = 'Escribe tu nombre completo con letras.';
+  if (name.length < 3) return m.textContent = 'Escriba su nombre completo.';
+  if (code.length < 3) return m.textContent = 'Escriba su nombre completo con letras.';
   if (!/^\d{6}$/.test(pin)) return m.textContent = 'El PIN debe tener exactamente 6 dígitos.';
   if (pin !== $('sPin2').value) return m.textContent = 'Los PIN no coinciden.';
   $('sCreate').disabled = true; m.textContent = 'Generando…';
   try {
     const ref = db.doc('students/' + code);
-    if ((await ref.get()).exists) throw new Error('Ya existe un enlace con ese nombre. Usa «Ya tengo mi enlace» con tu PIN.');
+    if ((await ref.get()).exists) throw new Error('Ya existe un enlace con ese nombre. Use «Ya tengo mi enlace» con su PIN.');
     const token = newToken();
     await ref.set({code, full_name: name, pin_hash: await hashPin(code, pin), invite_token: token, max_guests: MAX, created_at: new Date().toISOString()});
     await db.doc('invites/' + token).set({code});
@@ -632,7 +679,7 @@ $('loginForm').onsubmit = async e => {
   const m = $('lMsg'), code = slug($('lName').value), pin = $('lPin').value;
   m.className = 'msg';
   if (!db) return m.textContent = 'Esta vista no puede leer datos.';
-  if (!code || !/^\d{6}$/.test(pin)) return m.textContent = 'Escribe tu nombre completo y tu PIN de 6 dígitos.';
+  if (!code || !/^\d{6}$/.test(pin)) return m.textContent = 'Escriba su nombre completo y su PIN de 6 dígitos.';
   $('lBtn').disabled = true; m.textContent = 'Verificando…';
   const s = await db.doc('students/' + code).get().catch(() => null);
   const h = await hashPin(code, pin);
@@ -651,13 +698,13 @@ async function openPanel(code){
 }
 async function renderPanel(){
   const s = student, g = await guestsOf(s.code), max = s.max_guests ?? MAX, link = inviteUrl(s.invite_token, s.full_name);
-  $('pName').textContent = '¡Hola, ' + s.full_name + '!';
+  $('pName').textContent = s.full_name;
   $('pStats').innerHTML = '<div class="stat"><strong>' + g.length + '</strong><span>Registrados</span></div><div class="stat"><strong>' + Math.max(0, max - g.length) + '</strong><span>Cupos libres</span></div><div class="stat"><strong>' + max + '</strong><span>Cupo máximo</span></div>';
   $('pLink').textContent = link;
-  $('pWhats').href = 'https://wa.me/?text=' + encodeURIComponent('🎓 ¡Te invito a mi Ceremonia 2026 de Ingeniería Civil – UNHEVAL!\n📅 Martes 22 de diciembre · 9:15 a. m. · Huánuco\n\nConfirma tu asistencia aquí (solo escribe tu nombre):\n' + link);
+  $('pWhats').href = 'https://wa.me/?text=' + encodeURIComponent('Tengo el honor de invitarle a mi Ceremonia 2026 de Ingeniería Civil – UNHEVAL.\nMartes 22 de diciembre · 9:15 a. m. · Teatrín de la UNHEVAL, Huánuco\n\nConfirme su asistencia aquí:\n' + link);
   $('pGuests').innerHTML = g.length
     ? g.map((x,i) => '<div class="guest"><div><strong>' + (i+1) + '. ' + esc(x.full_name) + '</strong><small>Registrado: ' + esc(fmtDate(x.created_at)) + '</small></div><button type="button" class="danger" data-id="' + esc(x.id) + '">Eliminar</button></div>').join('')
-    : '<div class="empty">Todavía no hay invitados registrados. Comparte tu enlace para que se registren.</div>';
+    : '<div class="empty">Aún no hay invitados registrados. Comparta su enlace para que confirmen.</div>';
   $('pGuests').querySelectorAll('button').forEach(b => b.onclick = () => twoStep(b, async () => { await db.doc('guests/' + b.dataset.id).delete(); await renderPanel(); }));
 }
 $('pCopy').onclick = async () => {
@@ -739,7 +786,7 @@ const loadImg = async src => {
 };
 async function renderPass({guest, student, n}){
   passBlob = null; passName = guest; $('passSave').disabled = true;
-  $('pass').innerHTML = '<span class="wait">Preparando tu invitación…</span>';
+  $('pass').innerHTML = '<span class="wait">Preparando su invitación…</span>';
   const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H;
   const x = c.getContext('2d');
   await Promise.all(['500 40px "Cormorant Garamond"','italic 500 40px "Cormorant Garamond"','40px "Great Vibes"','500 40px Cinzel','700 40px Cinzel','700 40px Montserrat']
@@ -792,10 +839,21 @@ async function renderPass({guest, student, n}){
 $('passSave').onclick = async () => {
   if (!passBlob) return;
   const dl = await claude.use('downloads');
-  if (!dl){ $('passNote').textContent = 'Mantén presionada la imagen para guardarla en tu celular.'; return; }
+  if (!dl){ $('passNote').textContent = 'Mantenga presionada la imagen para guardarla en su celular.'; return; }
   dl.save({filename: 'invitacion-ingenieria-civil-' + slug(passName) + '.png', data: passBlob})
-    .then(() => { $('passNote').textContent = '¡Listo! Tu invitación se guardó.'; })
-    .catch(() => { $('passNote').textContent = 'Si no se descargó, mantén presionada la imagen para guardarla.'; });
+    .then(() => { $('passNote').textContent = 'Su invitación se guardó correctamente.'; })
+    .catch(() => { $('passNote').textContent = 'Si no se descargó, mantenga presionada la imagen para guardarla.'; });
+};
+
+
+/* ---------- agregar al calendario (.ics) ---------- */
+$('calBtn').onclick = async () => {
+  const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Ceremonia IC 2026//ES','BEGIN:VEVENT','UID:ceremonia-ic-2026@unheval',
+    'DTSTAMP:20261201T000000Z','DTSTART:20261222T141500Z','DTEND:20261222T171500Z','SUMMARY:Ceremonia 2026 · Ingeniería Civil UNHEVAL',
+    'LOCATION:Teatrín de la UNHEVAL\\, Huánuco','DESCRIPTION:Ceremonia 2026 de Ingeniería Civil - UNHEVAL','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const dl = await claude.use('downloads');
+  if (!dl){ $('calNote').textContent = 'Anote la fecha: martes 22 de diciembre de 2026, 9:15 a. m.'; return; }
+  dl.save({filename: 'ceremonia-ingenieria-civil-2026.ics', data: ics}).then(() => { $('calNote').textContent = 'Abra el archivo descargado para añadir el evento a su calendario.'; }).catch(() => {});
 };
 
 /* ---------- cuenta regresiva ---------- */
@@ -807,24 +865,6 @@ function tick(){
   $('seconds').textContent = String(sec % 60).padStart(2,'0');
 }
 tick(); setInterval(tick, 1000);
-
-
-/* ---------- ir a una sección (funciona aunque el visor no deje desplazar) ---------- */
-function goTo(el, smooth){
-  if (!el) return;
-  const y = () => el.getBoundingClientRect().top;
-  el.scrollIntoView({block:'start', behavior: smooth ? 'smooth' : 'instant'});
-  setTimeout(() => {
-    if (y() > 90){
-      const top = (document.scrollingElement || document.documentElement);
-      top.scrollTop = top.scrollTop + y();
-      window.scrollTo({top: window.scrollY + y(), behavior:'instant'});
-    }
-    setTimeout(() => {
-      if (y() > 90 && el.id === 'invitacion'){ document.querySelector('header').style.display = 'none'; window.scrollTo(0, 0); }
-    }, 120);
-  }, smooth ? 700 : 120);
-}
 
 /* ---------- abrir invitación ---------- */
 $('openBtn').onclick = () => {
@@ -844,6 +884,21 @@ audio.addEventListener('pause', refreshMusic); audio.addEventListener('play', re
 mbtn.onclick = () => { if (!audio.paused){ userPaused = true; audio.pause(); } else { userPaused = false; playMusic(); } };
 document.addEventListener('pointerdown', e => { if (!e.target.closest('#musicToggle')) playMusic(); }, {once:true, capture:true});
 
+function goTo(el, smooth){
+  if (!el) return;
+  const y = () => el.getBoundingClientRect().top;
+  el.scrollIntoView({block:'start', behavior: smooth ? 'smooth' : 'instant'});
+  setTimeout(() => {
+    if (y() > 90){
+      const top = (document.scrollingElement || document.documentElement);
+      top.scrollTop = top.scrollTop + y();
+      window.scrollTo({top: window.scrollY + y(), behavior:'instant'});
+    }
+    setTimeout(() => {
+      if (y() > 90 && el.id === 'invitacion'){ document.querySelector('header').style.display = 'none'; window.scrollTo(0, 0); }
+    }, 120);
+  }, smooth ? 700 : 120);
+}
 
 /* ---------- sobre de entrada ---------- */
 let setSobreInviter = () => {};

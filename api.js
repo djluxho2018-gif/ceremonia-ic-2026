@@ -92,7 +92,7 @@
   document.addEventListener('DOMContentLoaded', () => {
     const box = document.getElementById('adminLocked');
     if (!box) return;
-    box.innerHTML = '<form id="admForm" class="admin-login"><p>Escribe la clave de administrador.</p>' +
+    box.innerHTML = '<form id="admForm" class="admin-login"><p>Escriba la clave de administrador.</p>' +
       '<input id="admKey" type="password" autocomplete="current-password" placeholder="Clave de administrador" aria-label="Clave de administrador" required>' +
       '<button type="submit">Entrar</button><p class="msg" id="admMsg" role="status"></p></form>';
     document.getElementById('admForm').onsubmit = async e => {
