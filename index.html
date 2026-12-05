@@ -245,19 +245,16 @@ footer button{border:0;padding:6px;font-size:.6rem;color:var(--mute);margin-top:
 @keyframes latido2{0%,100%{box-shadow:0 10px 30px rgba(0,0,0,.5),0 0 0 0 rgba(200,16,46,.5)}50%{box-shadow:0 10px 30px rgba(0,0,0,.5),0 0 0 12px rgba(200,16,46,0)}}
 
 /* ---- cinta y moño ---- */
-.ribbon{position:absolute;top:60.6%;height:5.6%;width:51%;z-index:2;transition:transform 1.1s cubic-bezier(.55,0,.25,1),opacity 1.1s;
-  background:linear-gradient(180deg,#7d5a12 0%,#e9cf7d 20%,#b88a2a 42%,#fbefc0 60%,#c99a35 80%,#6f4f0e 100%);box-shadow:0 4px 8px rgba(0,0,0,.45)}
-.rib-l{left:0}.rib-r{right:0}
-.bow{position:absolute;z-index:3;left:50%;top:63.4%;width:72%;transform:translate(-50%,-48%);overflow:visible;filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}
-.bow g{transform-box:fill-box;transition:transform 1s cubic-bezier(.55,0,.3,1),opacity .9s ease}
-.bow .loop-l{transform-origin:100% 55%}.bow .loop-r{transform-origin:0 55%}
-.bow .tails{transform-origin:50% 0}.bow .knot{transform-origin:50% 50%}
-#sobre.untie .rib-l{transform:translateX(-102%);opacity:.0}
-#sobre.untie .rib-r{transform:translateX(102%);opacity:.0}
-#sobre.untie .bow .loop-l{transform:translate(-60%,-10%) rotate(-50deg) scale(.15);opacity:0}
-#sobre.untie .bow .loop-r{transform:translate(60%,-10%) rotate(50deg) scale(.15);opacity:0}
-#sobre.untie .bow .knot{transform:scale(0);opacity:0}
-#sobre.untie .bow .tails{transform:translateY(70%) scaleY(.4);opacity:0}
+.ribbon{position:absolute;top:calc(63.4% - var(--sw)*.0982);height:calc(var(--sw)*.1843);z-index:2;transition:transform 1.1s cubic-bezier(.55,0,.25,1),opacity 1.1s;filter:drop-shadow(0 3px 4px rgba(0,0,0,.4))}
+.rib-l{left:0;width:27.32%;background:url(img/cinta-izq.png) 0 0/100% 100%}.rib-r{right:0;width:27.22%;background:url(img/cinta-der.png) 0 0/100% 100%}
+.bow{position:absolute;z-index:3;left:27.13%;width:45.84%;top:calc(63.4% - var(--sw)*.0982);height:calc(var(--sw)*.1843);filter:drop-shadow(0 7px 8px rgba(0,0,0,.45));pointer-events:none}
+.bow img{position:absolute;top:0;height:100%;transition:transform 1s cubic-bezier(.55,0,.3,1),opacity .9s ease}
+.bow .loop-l{left:0;width:48.37%;transform-origin:100% 53%}
+.bow .loop-r{right:0;width:51.63%;transform-origin:0 53%}
+#sobre.untie .rib-l{transform:translateX(-102%);opacity:0}
+#sobre.untie .rib-r{transform:translateX(102%);opacity:0}
+#sobre.untie .bow .loop-l{transform:translate(-45%,8%) rotate(-38deg) scale(.25);opacity:0}
+#sobre.untie .bow .loop-r{transform:translate(45%,8%) rotate(38deg) scale(.25);opacity:0}
 
 /* ---- sobre ---- */
 .envelope{position:absolute;inset:0;z-index:5;transition:transform 1.25s cubic-bezier(.6,0,.35,1)}
@@ -300,7 +297,7 @@ footer button{border:0;padding:6px;font-size:.6rem;color:var(--mute);margin-top:
 #sobre.opening .flap-shadow{opacity:0}
 #sobre.opening .env-flap{transform:rotateX(180deg);transition-delay:.3s}
 #sobre.slide .envelope{transform:translateY(146%);pointer-events:none}
-@media (prefers-reduced-motion:reduce){.env-foot .hint,.seal:after,#sobre.ready .card-go{animation:none}.envelope,.env-flap,.ribbon,.bow g,.card-text>*{transition-duration:.01s !important;transition-delay:0s !important}}
+@media (prefers-reduced-motion:reduce){.env-foot .hint,.seal:after,#sobre.ready .card-go{animation:none}.envelope,.env-flap,.ribbon,.bow img,.card-text>*{transition-duration:.01s !important;transition-delay:0s !important}}
 .admin-login{max-width:360px;margin:0 auto;text-align:center}.admin-login input{width:100%}.admin-login button{width:100%;margin-top:10px}
 </style>
 </head>
@@ -365,25 +362,7 @@ footer button{border:0;padding:6px;font-size:.6rem;color:var(--mute);margin-top:
         <div class="c-place">9:15 a. m. · Teatrín de la UNHEVAL</div>
       </div>
       <div class="ribbon rib-l"></div><div class="ribbon rib-r"></div>
-      <svg class="bow" viewBox="0 0 220 150" aria-hidden="true">
-  <defs>
-    <linearGradient id="satin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7d6"/><stop offset=".35" stop-color="#d9b45a"/><stop offset=".6" stop-color="#f6e4a5"/><stop offset="1" stop-color="#8a6416"/></linearGradient>
-    <linearGradient id="satin2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2dc95"/><stop offset=".5" stop-color="#c39a3e"/><stop offset="1" stop-color="#7d5a12"/></linearGradient>
-  </defs>
-  <g class="tails">
-    <path d="M104,74 L76,146 L88,138 L96,149 L114,78Z" fill="url(#satin2)"/>
-    <path d="M116,74 L144,146 L132,138 L124,149 L106,78Z" fill="url(#satin2)"/>
-  </g>
-  <g class="loop-l">
-    <path d="M104,70 C80,26 18,8 10,46 C4,80 60,92 104,76Z" fill="url(#satin)"/>
-    <path d="M100,70 C78,40 34,30 28,50 C24,66 62,76 100,74Z" fill="#7d5a12" opacity=".35"/>
-  </g>
-  <g class="loop-r">
-    <path d="M116,70 C140,26 202,8 210,46 C216,80 160,92 116,76Z" fill="url(#satin)"/>
-    <path d="M120,70 C142,40 186,30 192,50 C196,66 158,76 120,74Z" fill="#7d5a12" opacity=".35"/>
-  </g>
-  <g class="knot"><rect x="98" y="58" width="24" height="30" rx="9" fill="url(#satin)"/><path d="M102,64h16" stroke="#fff" stroke-opacity=".8" stroke-width="2" stroke-linecap="round"/></g>
-</svg>
+      <div class="bow" aria-hidden="true"><img class="loop-l" src="img/lazo-izq.png" alt=""><img class="loop-r" src="img/lazo-der.png" alt=""></div>
       <button type="button" class="card-go" id="cardGo">VER INVITACIÓN ✦</button>
     </div>
     <div class="envelope" id="env">
